@@ -1,0 +1,19 @@
+{
+  "name": "Durvasasana",
+  "force": "pull",
+  "level": "advanced",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["hamstrings"],
+  "secondaryMuscles": ["abdominals", "hip flexors"],
+  "instructions": [
+    "Stand tall and lift one leg upward.",
+    "Hold your lifted leg and draw it behind your head.",
+    "Balance steadily on the standing leg.",
+    "Keep your spine long and core engaged.",
+    "Hold with controlled breathing before switching sides."
+  ],
+  "category": "balance",
+  "images": ["", ""],
+  "id": "durvasasana"
+}

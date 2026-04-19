@@ -1,0 +1,19 @@
+{
+  "name": "Vrischikasana",
+  "force": "push",
+  "level": "advanced",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["shoulders"],
+  "secondaryMuscles": ["triceps", "abdominals", "lower back"],
+  "instructions": [
+    "Begin in Forearm Stand (Pincha Mayurasana).",
+    "Stabilize shoulders by pressing firmly through forearms.",
+    "Slowly bend your knees and begin arching your back.",
+    "Lower your feet toward your head while keeping core engaged.",
+    "Maintain steady breathing and strong shoulder control before carefully exiting."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "vrischikasana"
+}   

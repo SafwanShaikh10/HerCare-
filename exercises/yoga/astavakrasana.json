@@ -1,0 +1,25 @@
+{
+  "name": "Astavakrasana",
+  "force": "push",
+  "level": "advanced",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "abdominals"
+  ],
+  "secondaryMuscles": [
+    "triceps",
+    "shoulders",
+    "obliques"
+  ],
+  "instructions": [
+    "Sit with legs extended forward.",
+    "Bend your right knee and hook your right leg over your right arm.",
+    "Cross your ankles and lean forward.",
+    "Press into your palms and lift your body off the floor.",
+    "Extend your legs to the side while balancing on your hands."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "astavakrasana"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Parivrtta Parsvakonasana",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["quadriceps"],
+  "secondaryMuscles": ["obliques", "glutes"],
+  "instructions": [
+    "Start in a lunge position.",
+    "Bring opposite elbow outside front knee.",
+    "Press palms together at chest.",
+    "Twist torso toward front leg.",
+    "Maintain balance and breathe steadily."
+  ],
+  "category": "balance",
+  "images": ["", ""],
+  "id": "parivrtta_parsvakonasana"
+}

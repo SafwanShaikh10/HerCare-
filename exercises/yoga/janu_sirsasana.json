@@ -1,0 +1,19 @@
+{
+  "name": "Janu Sirsasana",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": ["hamstrings"],
+  "secondaryMuscles": ["lower back"],
+  "instructions": [
+    "Sit with one leg extended and the other bent inward.",
+    "Bring the sole of the bent foot to your inner thigh.",
+    "Inhale and lengthen your spine.",
+    "Exhale and fold forward over the extended leg.",
+    "Hold and breathe before switching sides."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "janu_sirsasana"
+}

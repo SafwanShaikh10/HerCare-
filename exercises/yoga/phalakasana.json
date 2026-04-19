@@ -1,0 +1,19 @@
+{
+  "name": "Phalakasana",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["abdominals"],
+  "secondaryMuscles": ["shoulders", "triceps"],
+  "instructions": [
+    "Start on hands and knees.",
+    "Step feet back into plank position.",
+    "Keep body in a straight line.",
+    "Engage your core and press through palms.",
+    "Hold while breathing steadily."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "phalakasana"
+}

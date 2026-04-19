@@ -1,0 +1,19 @@
+{
+  "name": "Malasana",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["glutes"],
+  "secondaryMuscles": ["adductors", "lower back"],
+  "instructions": [
+    "Stand with feet slightly wider than hip-width.",
+    "Lower into a deep squat.",
+    "Bring your palms together at your chest.",
+    "Press elbows against your inner knees.",
+    "Keep spine tall and breathe steadily."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "malasana"
+}

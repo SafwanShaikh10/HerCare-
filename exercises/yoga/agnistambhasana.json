@@ -1,0 +1,26 @@
+{
+  "name": "Agnistambhasana",
+  "force": "static",
+  "level": "intermediate",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "glutes"
+  ],
+  "secondaryMuscles": [
+    "hip flexors"
+  ],
+  "instructions": [
+    "Sit on the mat and bend both knees.",
+    "Stack one shin directly on top of the other so both are parallel to the floor.",
+    "Flex your feet to protect the knees.",
+    "Sit tall with a straight spine and gently fold forward if comfortable.",
+    "Hold the stretch while breathing deeply, then switch sides."
+  ],
+  "category": "stretching",
+  "images": [
+    "",
+    ""
+  ],
+  "id": "agnistambhasana"
+}

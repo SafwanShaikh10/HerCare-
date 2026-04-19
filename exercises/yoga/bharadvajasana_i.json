@@ -1,0 +1,23 @@
+{
+  "name": "Bharadvajasana I",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "obliques"
+  ],
+  "secondaryMuscles": [
+    "lower back"
+  ],
+  "instructions": [
+    "Sit with legs folded to one side.",
+    "Lengthen your spine.",
+    "Twist your torso toward the opposite side.",
+    "Place one hand behind you and the other on your knee.",
+    "Hold the twist and breathe deeply before switching sides."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "bharadvajasana_i"
+}

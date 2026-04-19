@@ -1,0 +1,19 @@
+{
+  "name": "Kapotasana",
+  "force": "push",
+  "level": "advanced",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["hip flexors"],
+  "secondaryMuscles": ["quadriceps", "shoulders", "lower back"],
+  "instructions": [
+    "Begin kneeling upright.",
+    "Place your hands on your lower back.",
+    "Arch your back and push your hips forward.",
+    "Reach your hands toward your heels.",
+    "Hold with steady breathing before returning slowly."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "kapotasana"
+}

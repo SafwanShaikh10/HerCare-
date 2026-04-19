@@ -1,0 +1,19 @@
+{
+  "name": "Makara Adho Mukha Svanasana",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["shoulders"],
+  "secondaryMuscles": ["abdominals", "hamstrings"],
+  "instructions": [
+    "Start in Forearm Plank.",
+    "Lift your hips toward the ceiling.",
+    "Keep forearms grounded and spine long.",
+    "Press heels gently toward the floor.",
+    "Hold and breathe steadily."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "makara_adho_mukha_svanasana"
+}

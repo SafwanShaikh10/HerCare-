@@ -1,0 +1,19 @@
+{
+  "name": "Marichyasana III",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["obliques"],
+  "secondaryMuscles": ["lower back"],
+  "instructions": [
+    "Sit with one leg bent and foot flat on the floor.",
+    "Place opposite elbow outside the bent knee.",
+    "Twist your torso toward the bent leg.",
+    "Keep spine long and chest lifted.",
+    "Hold and breathe before switching sides."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "marichyasana_iii"
+}

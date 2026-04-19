@@ -1,0 +1,27 @@
+{
+  "name": "Ardha Bhekasana",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "hip flexors",
+    "shoulders"
+  ],
+  "instructions": [
+    "Lie on your stomach with legs extended behind you.",
+    "Bend your right knee and reach your right hand back to hold your foot.",
+    "Gently press your foot toward the floor beside your hip.",
+    "Keep your chest lifted and avoid straining your lower back.",
+    "Hold with steady breathing, then repeat on the other side."
+  ],
+  "category": "stretching",
+  "images": [
+    "",
+    ""
+  ],
+  "id": "ardha_bhekasana"
+}

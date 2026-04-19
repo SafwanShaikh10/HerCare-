@@ -1,0 +1,19 @@
+{
+  "name": "Urdhva Dhanurasana",
+  "force": "push",
+  "level": "advanced",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["chest"],
+  "secondaryMuscles": ["shoulders", "triceps", "glutes", "lower back"],
+  "instructions": [
+    "Lie on your back with knees bent and feet hip-width apart.",
+    "Place palms beside ears with fingers pointing toward shoulders.",
+    "Press firmly into hands and feet while lifting hips and chest upward.",
+    "Straighten arms as much as comfortable and open your chest fully.",
+    "Keep knees aligned and breathe steadily before lowering with control."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "urdhva_dhanurasana"
+}

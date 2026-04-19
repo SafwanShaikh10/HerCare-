@@ -1,0 +1,19 @@
+{
+  "name": "Supta Matsyendrasana",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["obliques"],
+  "secondaryMuscles": ["lower back"],
+  "instructions": [
+    "Lie on your back.",
+    "Bring one knee toward your chest.",
+    "Guide the knee across your body.",
+    "Extend opposite arm outward.",
+    "Turn head opposite direction and breathe deeply."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "supta_matsyendrasana"
+}

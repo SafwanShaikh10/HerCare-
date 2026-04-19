@@ -1,0 +1,24 @@
+{
+  "name": "Ardha Uttanasana",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "hamstrings"
+  ],
+  "secondaryMuscles": [
+    "lower back",
+    "abdominals"
+  ],
+  "instructions": [
+    "Stand tall and fold forward from the hips.",
+    "Place your fingertips on the floor or shins.",
+    "Inhale and lift your torso halfway up, keeping your back flat.",
+    "Lengthen through the crown of your head while engaging your core.",
+    "Exhale and fold back down or return to standing."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "ardha_uttanasana"
+}

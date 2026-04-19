@@ -1,0 +1,19 @@
+{
+  "name": "Marjaryasana",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["abdominals"],
+  "secondaryMuscles": ["lower back"],
+  "instructions": [
+    "Start in tabletop position.",
+    "Exhale and round your spine toward the ceiling.",
+    "Tuck your chin toward your chest.",
+    "Engage your core fully.",
+    "Inhale to release or alternate with Cow Pose."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "marjaryasana"
+}

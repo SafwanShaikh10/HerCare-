@@ -1,0 +1,60 @@
+[000] param=None            val=None        >> Test Parameter Result(s) Biological Reference Interval Sample
+[001] param=None            val=None        >> ANTIMULLERIAN HORMONE(AMH): 8.64 ng/mL Fertility Reference: Optimal: 4.00-6.80 ng/mL Ser
+[002] param=None            val=None        >> (Mullerian Inhibiting Substance) Satisfactory: 2.20-3.99 ng/mL
+[003] param=None            val=None        >> Low: 0.30-2.19 ng/mL
+[004] param=None            val=None        >> Very Low: 0.0-0.29 ng/mL
+[005] param=None            val=6.8         >> High level: >6.80 ng/mL
+[006] param=None            val=None        >> Age Reference: (ng/mL)
+[007] param=None            val=None        >> 12-17 yrs: 3.16-4.82
+[008] param=None            val=None        >> 18-24 yrs: 4.10-5.12
+[009] param=None            val=None        >> 25-29 yrs: 2.82-3.76
+[010] param=None            val=None        >> 30-34 yrs: 3.19-3.95
+[011] param=None            val=None        >> 35-39 yrs: 1.41-2.35
+[012] param=None            val=None        >> 40-44 yrs: 0.76-1.40
+[013] param=None            val=None        >> Antimullerian hormone (AMH), also known as mullerian-inhibiting substance, is produced by ovarian granulosa cells in females: AMH levels represent the ovarian follicular pool/ Ovarian reserve: A serum level of AMH strongly correlates with antral follicle count and reflects the size of
+[014] param=None            val=6.8         >> primordial follicle pool. High AMH levels (>6.80) predicts- Ovarian hyperstimulation syndrome PCOS_
+[015] param=None            val=None        >> Clinical application: Assess ovarian status, including follicle development; ovarian reserve, and ovarian responsiveness (Infertility) protocols
+[016] param=None            val=None        >> #Assess ovarian function in patients with Polycystic ovarian syndrome (PCOS) *Assess menopausal status, including premature ovarian failure
+[017] param=None            val=None        >> ~Evaluate infants with ambiguous genitalial others
+[018] param=None            val=None        >> ~Evaluate testicular function in infants and children
+[019] param=AMH             val=None        >> #Diagnose and monitor patients with AMH secreting tumours
+[020] param=Glucose         val=None        >> RANDOM PLASMA GLUCOSE
+[021] param=Glucose         val=None        >> Random Plasma Glucose
+[022] param=None            val=87.0        >> 87 mg%
+[023] param=None            val=None        >> 60-140 mg%
+[024] param=Platelet        val=None        >> Pla
+[025] param=None            val=None        >> [GOD-POD]
+[026] param=None            val=None        >> LIVER FUNCTIONS TESTS
+[027] param=None            val=None        >> S. BILIRUBIN Direct
+[028] param=None            val=0.3         >> 0.3 mg%
+[029] param=None            val=None        >> 0.1-0.4 mg%
+[030] param=None            val=None        >> Ser
+[031] param=None            val=None        >> S. BILIRUBIN Indirect 0.3 mg% 0.2-0.6 mg% Ser
+[032] param=None            val=None        >> BILIRUBIN Total
+[033] param=None            val=0.6         >> 0.6 mg%
+[034] param=None            val=None        >> 0.2-1.3 mg%
+[035] param=None            val=None        >> Ser
+[036] param=None            val=None        >> [Diazotized Sulphanilic Acid]
+[037] param=None            val=None        >> Proteins Total
+[038] param=None            val=None        >> 8.2 gmo 6.3-8.2 gm%
+[039] param=None            val=None        >> Ser
+[040] param=None            val=None        >> [Biuret]
+[041] param=None            val=None        >> Albumin
+[042] param=None            val=None        >> 4.7 gm% 3.5-5.0 gm% Ser
+[043] param=None            val=None        >> [BCG]
+[044] param=None            val=None        >> S.Globulin
+[045] param=None            val=3.5         >> 3.5 gm%
+[046] param=None            val=None        >> 1.5-3.0 gm%
+[047] param=None            val=None        >> [Calculation]
+[048] param=None            val=None        >> AG Ratio
+[049] param=None            val=1.33        >> 1.33
+[050] param=None            val=None        >> 1.1-2.3
+[051] param=None            val=None        >> [Calculation]
+[052] param=None            val=None        >> S G 0 T (AST) 22 IU/L Male: 17-59 IU/L Ser
+[053] param=None            val=None        >> [IFCC Kinetic]
+[054] param=None            val=None        >> Female: 14-36 IUJL
+[055] param=None            val=None        >> S G P T (ALT) 27 IU/L Male: 21-72 IU/L Ser
+[056] param=None            val=None        >> [IFCC Kinetic]
+[057] param=None            val=None        >> Female: 9-52 IUJL
+[058] param=None            val=None        >> Alkaline Phosphatase 82   IU/L 38-126 IU/L Ser
+[059] param=None            val=None        >> [P-nitrophenol phosphate]

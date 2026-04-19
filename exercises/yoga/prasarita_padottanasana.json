@@ -1,0 +1,19 @@
+{
+  "name": "Prasarita Padottanasana",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["hamstrings"],
+  "secondaryMuscles": ["calves", "lower back"],
+  "instructions": [
+    "Stand with feet wide apart.",
+    "Inhale and lengthen spine.",
+    "Exhale and fold forward.",
+    "Place hands on floor or ankles.",
+    "Hold and breathe steadily."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "prasarita_padottanasana"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Tulasana",
+  "force": "push",
+  "level": "advanced",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["abdominals"],
+  "secondaryMuscles": ["shoulders", "triceps"],
+  "instructions": [
+    "Sit cross-legged or in Lotus Pose.",
+    "Place palms beside hips.",
+    "Press down through hands to lift hips off floor.",
+    "Engage lower abdomen and keep shoulders stable.",
+    "Hold with controlled breathing, then release slowly."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "tulasana"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Gomukhasana",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["shoulders"],
+  "secondaryMuscles": ["glutes", "triceps"],
+  "instructions": [
+    "Sit with knees bent and stack one knee over the other.",
+    "Bring one arm overhead and bend the elbow.",
+    "Reach the opposite arm behind your back to clasp hands.",
+    "Lift your chest and keep your spine straight.",
+    "Hold while breathing deeply, then switch sides."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "gomukhasana"
+}

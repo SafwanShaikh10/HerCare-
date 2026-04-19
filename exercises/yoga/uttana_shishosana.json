@@ -1,0 +1,19 @@
+{
+  "name": "Uttana Shishosana",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["shoulders"],
+  "secondaryMuscles": ["lower back"],
+  "instructions": [
+    "Begin in tabletop position.",
+    "Walk hands forward while keeping hips above knees.",
+    "Lower chest toward the floor.",
+    "Rest forehead or chin on the mat.",
+    "Lengthen spine and breathe deeply."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "uttana_shishosana"
+}

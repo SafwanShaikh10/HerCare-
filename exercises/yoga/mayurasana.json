@@ -1,0 +1,19 @@
+{
+  "name": "Mayurasana",
+  "force": "push",
+  "level": "advanced",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["forearms"],
+  "secondaryMuscles": ["abdominals", "shoulders"],
+  "instructions": [
+    "Kneel and place palms on the floor with fingers pointing back.",
+    "Bend elbows and place them against your abdomen.",
+    "Lean forward shifting weight onto your arms.",
+    "Lift your legs straight behind you.",
+    "Balance your body parallel to the floor."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "mayurasana"
+}

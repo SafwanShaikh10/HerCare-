@@ -1,0 +1,24 @@
+{
+  "name": "Bhekasana",
+  "force": "pull",
+  "level": "advanced",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "quadriceps"
+  ],
+  "secondaryMuscles": [
+    "hip flexors",
+    "shoulders"
+  ],
+  "instructions": [
+    "Lie on your stomach.",
+    "Bend both knees and reach back to hold your feet.",
+    "Press your feet toward the floor beside your hips.",
+    "Lift your chest while keeping hips grounded.",
+    "Hold steadily with controlled breathing."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "bhekasana"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Vriksasana",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["quadriceps"],
+  "secondaryMuscles": ["calves", "abdominals"],
+  "instructions": [
+    "Stand tall and shift weight onto one leg.",
+    "Place opposite foot on inner thigh or calf.",
+    "Bring palms together at chest or overhead.",
+    "Keep hips squared and gaze focused.",
+    "Maintain balance with steady breathing."
+  ],
+  "category": "balance",
+  "images": ["", ""],
+  "id": "vriksasana"
+}   

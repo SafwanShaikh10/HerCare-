@@ -1,0 +1,108 @@
+from flask import Flask, render_template, request, send_from_directory, abort
+from flask_cors import CORS
+import os
+from exercise_finder import load_exercises, find_exercise
+
+app = Flask(__name__)
+CORS(app)
+
+# Configuration
+EXERCISES_DIR = os.path.dirname(os.path.abspath(__file__))
+exercises = {}
+
+# Load exercises
+try:
+    print(f"Loading exercises from {EXERCISES_DIR}")
+    exercises = load_exercises(EXERCISES_DIR)
+    print(f"Loaded {len(exercises)} exercises.")
+except Exception as e:
+    print(f"Error loading exercises: {e}")
+    exercises = {}
+
+@app.route('/', methods=['GET', 'POST'])
+def index():
+    match = None
+    exercise_data = None
+    search_query = ""
+    error = None
+
+    if request.method == 'POST':
+        search_query = request.form.get('exercise_name', '').strip()
+        if search_query:
+            match_name = find_exercise(search_query, exercises)
+            if match_name:
+                match = match_name
+                try:
+                    import json
+                    files_path = exercises[match_name]
+                    with open(files_path, 'r', encoding='utf-8') as f:
+                        exercise_data = json.load(f)
+                    
+                    # Add directory path to images so we can serve them
+                    # The images in JSON are relative like "3_4_Sit-Up/0.jpg"
+                    # We will serve them via a specific route
+                except Exception as e:
+                    error = f"Error loading exercise data: {e}"
+            else:
+                error = f"No matching exercise found for '{search_query}'"
+
+    return render_template('index.html', match=match, exercise=exercise_data, query=search_query, error=error)
+
+@app.route('/images/<path:filename>')
+def serve_image(filename):
+    # Security check: prevent directory traversal
+    if '..' in filename or filename.startswith('/'):
+        abort(404)
+    return send_from_directory(EXERCISES_DIR, filename)
+
+@app.route('/api/exercise', methods=['GET'])
+def api_get_exercise():
+    search_query = request.args.get('name', '').strip()
+    if not search_query:
+        return {"error": "No exercise name provided"}, 400
+    
+    match_name = find_exercise(search_query, exercises)
+    if not match_name:
+        return {"error": f"No matching exercise found for '{search_query}'"}, 404
+
+    try:
+        import json
+        files_path = exercises[match_name]
+        with open(files_path, 'r', encoding='utf-8') as f:
+            exercise_data = json.load(f)
+        
+        # Convert relative image paths to full URLs
+        # Assuming the server is running on the current host/port
+        # We'll use request.host_url
+        base_url = request.host_url
+        image_urls = []
+        for img_path in exercise_data.get('images', []):
+            # img_path is like "3_4_Sit-Up/0.jpg"
+            # We serve at /images/
+            full_url = f"{base_url}images/{img_path}"
+            image_urls.append(full_url)
+            
+        response = {
+            "name": exercise_data.get('name', match_name),
+            "instructions": exercise_data.get('instructions', []),
+            "images": image_urls,
+            "category": exercise_data.get('category', 'unknown'),
+            "level": exercise_data.get('level', 'unknown'),
+            "primaryMuscles": exercise_data.get('primaryMuscles', [])
+        }
+        return response
+        
+    except Exception as e:
+        return {"error": f"Error loading exercise data: {str(e)}"}, 500
+
+@app.route('/api/exercises/list', methods=['GET'])
+def api_list_exercises():
+    try:
+        # Return sorted list of exercise names
+        exercise_names = sorted(exercises.keys())
+        return {"exercises": exercise_names}
+    except Exception as e:
+        return {"error": f"Error listing exercises: {str(e)}"}, 500
+
+if __name__ == '__main__':
+    app.run(host='0.0.0.0', port=5000, debug=False)

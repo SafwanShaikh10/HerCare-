@@ -1,0 +1,19 @@
+{
+  "name": "Eka Pada Rajakapotasana",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["glutes"],
+  "secondaryMuscles": ["hip flexors", "lower back"],
+  "instructions": [
+    "Start in Downward Dog.",
+    "Bring one knee forward and place it behind your wrist.",
+    "Extend the opposite leg straight back.",
+    "Square your hips and lift your chest.",
+    "Hold and breathe deeply before switching sides."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "eka_pada_rajakapotasana"
+}

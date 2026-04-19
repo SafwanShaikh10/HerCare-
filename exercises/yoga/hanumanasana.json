@@ -1,0 +1,19 @@
+{
+  "name": "Hanumanasana",
+  "force": "static",
+  "level": "advanced",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["hamstrings"],
+  "secondaryMuscles": ["hip flexors", "quadriceps"],
+  "instructions": [
+    "Start in a low lunge.",
+    "Slowly slide your front heel forward.",
+    "Extend your back leg straight behind you.",
+    "Lower your hips toward the floor into a split.",
+    "Keep your torso upright and breathe deeply."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "hanumanasana"
+}

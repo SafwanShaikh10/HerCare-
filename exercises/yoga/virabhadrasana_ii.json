@@ -1,0 +1,19 @@
+{
+  "name": "Virabhadrasana II",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["quadriceps"],
+  "secondaryMuscles": ["glutes", "shoulders"],
+  "instructions": [
+    "Stand wide with arms extended sideways.",
+    "Turn front foot outward and bend knee to 90 degrees.",
+    "Keep back leg straight and strong.",
+    "Gaze over front fingertips.",
+    "Maintain steady breathing before switching sides."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "virabhadrasana_ii"
+}

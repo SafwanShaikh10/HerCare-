@@ -1,0 +1,29 @@
+{
+  "name": "Adho Mukha Svanasana",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "hamstrings",
+    "shoulders"
+  ],
+  "secondaryMuscles": [
+    "calves",
+    "triceps",
+    "abdominals"
+  ],
+  "instructions": [
+    "Begin on your hands and knees with wrists under shoulders and knees under hips.",
+    "Spread your fingers wide and press firmly into the mat.",
+    "Lift your knees off the floor and raise your hips toward the ceiling, forming an inverted V shape.",
+    "Keep your spine long, press your heels toward the floor, and relax your head between your arms.",
+    "Breathe deeply and hold the position for several breaths before gently releasing."
+  ],
+  "category": "stretching",
+  "images": [
+    "",
+    ""
+  ],
+  "id": "adho_mukha_svanasana"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Natarajasana",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["quadriceps"],
+  "secondaryMuscles": ["shoulders", "hip flexors", "abdominals"],
+  "instructions": [
+    "Stand tall and shift weight onto one leg.",
+    "Bend the opposite knee and grab your ankle from behind.",
+    "Extend your free arm forward.",
+    "Lift the back leg upward while leaning slightly forward.",
+    "Hold steady balance and breathe before switching sides."
+  ],
+  "category": "balance",
+  "images": ["", ""],
+  "id": "natarajasana"
+}

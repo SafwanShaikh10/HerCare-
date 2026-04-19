@@ -1,0 +1,24 @@
+{
+  "name": "Bakasana",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [
+    "abdominals",
+    "forearms"
+  ],
+  "instructions": [
+    "Squat down and place your palms on the floor.",
+    "Bend your elbows slightly and place your knees on your upper arms.",
+    "Shift your weight forward onto your hands.",
+    "Lift one foot, then the other off the ground.",
+    "Balance steadily while engaging your core."
+  ],
+  "category": "balance",
+  "images": ["", ""],
+  "id": "bakasana"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Garbha Pindasana",
+  "force": "static",
+  "level": "advanced",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": ["abdominals"],
+  "secondaryMuscles": ["hip flexors"],
+  "instructions": [
+    "Sit in Lotus Pose.",
+    "Thread your arms through your crossed legs.",
+    "Lift your feet off the floor.",
+    "Balance on your sitting bones.",
+    "Hold steady breathing."
+  ],
+  "category": "balance",
+  "images": ["", ""],
+  "id": "garbha_pindasana"
+}

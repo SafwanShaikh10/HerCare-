@@ -1,0 +1,19 @@
+{
+  "name": "Ganda Bherundasana",
+  "force": "push",
+  "level": "advanced",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["shoulders"],
+  "secondaryMuscles": ["lower back", "abdominals"],
+  "instructions": [
+    "Begin in Forearm Stand.",
+    "Shift your chest forward beyond your elbows.",
+    "Lower your chin toward the floor.",
+    "Extend your legs overhead while balancing.",
+    "Maintain strong core engagement throughout."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "ganda_bherundasana"
+}

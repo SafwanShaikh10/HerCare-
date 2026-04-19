@@ -1,0 +1,26 @@
+{
+  "name": "Anantasana",
+  "force": "static",
+  "level": "intermediate",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "obliques"
+  ],
+  "secondaryMuscles": [
+    "hip abductors"
+  ],
+  "instructions": [
+    "Lie on your side with legs extended straight.",
+    "Support your head with your lower arm.",
+    "Lift your top leg upward and hold your big toe if possible.",
+    "Keep both legs straight and core engaged.",
+    "Hold with steady breathing before switching sides."
+  ],
+  "category": "stretching",
+  "images": [
+    "",
+    ""
+  ],
+  "id": "anantasana"
+}

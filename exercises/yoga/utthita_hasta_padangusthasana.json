@@ -1,0 +1,19 @@
+{
+  "name": "Utthita Hasta Padangusthasana",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["hamstrings"],
+  "secondaryMuscles": ["abdominals", "hip flexors"],
+  "instructions": [
+    "Stand tall and shift weight onto one leg.",
+    "Lift opposite knee toward chest and hold big toe with fingers.",
+    "Straighten lifted leg forward while keeping spine upright.",
+    "Keep standing leg firm and hips level.",
+    "Maintain balance with steady breathing before switching sides."
+  ],
+  "category": "balance",
+  "images": ["", ""],
+  "id": "utthita_hasta_padangusthasana"
+}

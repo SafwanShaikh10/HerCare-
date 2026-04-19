@@ -1,0 +1,19 @@
+{
+  "name": "Supta Padangusthasana",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": ["hamstrings"],
+  "secondaryMuscles": ["calves", "hip flexors", "lower back"],
+  "instructions": [
+    "Lie flat on your back with both legs extended and arms resting beside your body.",
+    "Bend your right knee toward your chest and loop two fingers around your big toe (or use a strap).",
+    "Inhale and slowly straighten the lifted leg toward the ceiling while keeping the opposite leg firmly grounded.",
+    "Keep hips level and avoid lifting the lower back off the floor.",
+    "Hold the stretch with steady breathing, then lower gently and switch sides."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "supta_padangusthasana"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Baddha Konasana",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "adductors"
+  ],
+  "secondaryMuscles": [
+    "hip flexors"
+  ],
+  "instructions": [
+    "Sit with your spine straight.",
+    "Bring the soles of your feet together.",
+    "Hold your feet with your hands.",
+    "Allow your knees to gently move toward the floor.",
+    "Hold the stretch while breathing deeply."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "baddha_konasana"
+}

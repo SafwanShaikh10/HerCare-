@@ -1,0 +1,24 @@
+{
+  "name": "Bhujangasana",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "lower back"
+  ],
+  "secondaryMuscles": [
+    "shoulders",
+    "abdominals"
+  ],
+  "instructions": [
+    "Lie face down with palms under your shoulders.",
+    "Press into your hands and lift your chest.",
+    "Keep elbows slightly bent and shoulders relaxed.",
+    "Engage your lower back muscles.",
+    "Hold briefly, then lower slowly."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "bhujangasana"
+}   

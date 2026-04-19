@@ -1,0 +1,19 @@
+{
+  "name": "Urdhva Prasarita Eka Padasana",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["hamstrings"],
+  "secondaryMuscles": ["glutes", "lower back"],
+  "instructions": [
+    "Stand tall and fold forward.",
+    "Shift weight onto one leg.",
+    "Lift the opposite leg straight upward behind you.",
+    "Keep hips squared and standing leg strong.",
+    "Hold balance with steady breathing before switching sides."
+  ],
+  "category": "balance",
+  "images": ["", ""],
+  "id": "urdhva_prasarita_eka_padasana"
+}

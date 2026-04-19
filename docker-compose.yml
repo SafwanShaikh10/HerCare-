@@ -1,0 +1,66 @@
+# =================================================================
+# HERCARE+ MASTER DEPLOYMENT MANIFEST (DOCKER COMPOSE)
+# =================================================================
+# This manifest orchestrates all 5 HerCare+ microservices.
+# Usage: docker-compose up --build
+# =================================================================
+
+version: '3.8'
+
+services:
+  # 1. Main Gateway & User Management
+  gateway:
+    build: ./exercises/PCOS
+    ports:
+      - "3000:3000"
+    env_file: .env
+    depends_on:
+      - exercise-engine
+      - lab-scanner
+      - yoga-engine
+      - ultrasound-api
+    networks:
+      - hercare-network
+
+  # 2. Exercise Search & Multi-Image Gallery
+  exercise-engine:
+    build: ./exercises/Zmodel
+    ports:
+      - "5000:5000"
+    networks:
+      - hercare-network
+    volumes:
+      - ./exercises/Zmodel:/app # Mount for dynamic image serving
+
+  # 3. Medical Lab Report Scanner (OCR)
+  lab-scanner:
+    build: ./exercises/lab_scanner
+    ports:
+      - "5001:5001"
+    networks:
+      - hercare-network
+
+  # 4. Yoga AI Pose Estimation
+  yoga-engine:
+    build: ./exercises/yoga
+    ports:
+      - "5002:5002"
+    networks:
+      - hercare-network
+
+  # 5. Ultrasound PCOS Analysis API
+  ultrasound-api:
+    build: ./exercises/Ultrasoundmodelfinal
+    ports:
+      - "5003:5003"
+    networks:
+      - hercare-network
+    volumes:
+      - ./monitoring/mlruns:/app/mlruns # Centralized Monitoring
+
+networks:
+  hercare-network:
+    driver: bridge
+
+volumes:
+  mlflow-data:

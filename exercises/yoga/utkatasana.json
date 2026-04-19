@@ -1,0 +1,19 @@
+{
+  "name": "Utkatasana",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["quadriceps"],
+  "secondaryMuscles": ["glutes", "abdominals"],
+  "instructions": [
+    "Stand with feet hip-width apart.",
+    "Bend knees and lower hips as if sitting back.",
+    "Raise arms overhead keeping shoulders relaxed.",
+    "Keep knees aligned with toes and chest lifted.",
+    "Hold with steady breathing."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "utkatasana"
+}

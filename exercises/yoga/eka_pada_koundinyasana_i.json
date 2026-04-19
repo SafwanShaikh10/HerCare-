@@ -1,0 +1,19 @@
+{
+  "name": "Eka Pada Koundinyasana I",
+  "force": "push",
+  "level": "advanced",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["shoulders"],
+  "secondaryMuscles": ["triceps", "abdominals", "obliques"],
+  "instructions": [
+    "Start in a twisted lunge position.",
+    "Place your palms on the floor shoulder-width apart.",
+    "Hook your front leg over one arm.",
+    "Shift weight forward and lift both legs off the floor.",
+    "Extend legs outward while balancing on your hands."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "eka_pada_koundinyasana_i"
+}

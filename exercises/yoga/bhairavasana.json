@@ -1,0 +1,24 @@
+{
+  "name": "Bhairavasana",
+  "force": "static",
+  "level": "advanced",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "hamstrings"
+  ],
+  "secondaryMuscles": [
+    "hip flexors",
+    "abdominals"
+  ],
+  "instructions": [
+    "Sit with legs extended.",
+    "Lift one leg and place it behind your shoulder.",
+    "Extend the other leg forward.",
+    "Balance upright while holding your lifted leg.",
+    "Maintain steady breathing and switch sides."
+  ],
+  "category": "balance",
+  "images": ["", ""],
+  "id": "bhairavasana"
+}

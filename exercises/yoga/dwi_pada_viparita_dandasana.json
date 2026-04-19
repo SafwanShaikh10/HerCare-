@@ -1,0 +1,19 @@
+{
+  "name": "Dwi Pada Viparita Dandasana",
+  "force": "push",
+  "level": "advanced",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["chest"],
+  "secondaryMuscles": ["shoulders", "triceps", "hip flexors"],
+  "instructions": [
+    "Lie on your back and press up into Wheel Pose.",
+    "Lower onto your forearms carefully.",
+    "Interlace fingers behind your head if comfortable.",
+    "Keep hips lifted and chest open.",
+    "Hold with steady breathing before carefully exiting."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "dwi_pada_viparita_dandasana"
+}

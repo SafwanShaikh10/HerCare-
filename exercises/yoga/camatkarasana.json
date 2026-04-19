@@ -1,0 +1,25 @@
+{
+  "name": "Camatkarasana",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [
+    "glutes",
+    "hip flexors",
+    "abdominals"
+  ],
+  "instructions": [
+    "Start in Downward Facing Dog.",
+    "Shift weight onto your right hand and right foot.",
+    "Lift your left leg and step it behind you.",
+    "Open your chest toward the ceiling while lifting your hips.",
+    "Extend your top arm overhead and breathe steadily before returning."
+  ],
+  "category": "balance",
+  "images": ["", ""],
+  "id": "camatkarasana"
+}

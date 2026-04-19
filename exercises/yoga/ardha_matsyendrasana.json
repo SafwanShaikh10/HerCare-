@@ -1,0 +1,27 @@
+{
+  "name": "Ardha Matsyendrasana",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "obliques"
+  ],
+  "secondaryMuscles": [
+    "lower back",
+    "glutes"
+  ],
+  "instructions": [
+    "Sit with legs extended in front of you.",
+    "Bend your right knee and place your right foot outside your left thigh.",
+    "Bend your left knee and tuck your left foot near your right hip.",
+    "Twist your torso to the right, placing your left elbow outside your right knee.",
+    "Lengthen your spine with each inhale and deepen the twist with each exhale. Repeat on the other side."
+  ],
+  "category": "stretching",
+  "images": [
+    "",
+    ""
+  ],
+  "id": "ardha_matsyendrasana"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Ustrasana",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["hip flexors"],
+  "secondaryMuscles": ["quadriceps", "chest", "shoulders"],
+  "instructions": [
+    "Kneel with knees hip-width apart.",
+    "Place hands on lower back for support.",
+    "Press hips forward while arching chest upward.",
+    "Reach hands toward heels if comfortable.",
+    "Keep neck neutral and breathe steadily."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "ustrasana"
+}

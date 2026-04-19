@@ -1,0 +1,19 @@
+{
+  "name": "Virasana",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": ["quadriceps"],
+  "secondaryMuscles": ["lower back"],
+  "instructions": [
+    "Kneel with knees together and feet slightly apart.",
+    "Sit between your heels.",
+    "Place hands on thighs.",
+    "Keep spine upright and shoulders relaxed.",
+    "Breathe calmly and evenly."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "virasana"
+}

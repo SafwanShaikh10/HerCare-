@@ -1,0 +1,19 @@
+{
+  "name": "Salamba Sirsasana",
+  "force": "push",
+  "level": "advanced",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["shoulders"],
+  "secondaryMuscles": ["abdominals", "triceps"],
+  "instructions": [
+    "Kneel and place forearms on the floor.",
+    "Interlace fingers and place crown of head on mat.",
+    "Lift knees and walk feet closer.",
+    "Slowly lift legs upward.",
+    "Balance vertically with strong core engagement."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "salamba_sirsasana"
+}

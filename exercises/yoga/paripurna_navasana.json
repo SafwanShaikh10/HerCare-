@@ -1,0 +1,19 @@
+{
+  "name": "Paripurna Navasana",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["abdominals"],
+  "secondaryMuscles": ["hip flexors"],
+  "instructions": [
+    "Sit with knees bent and feet on the floor.",
+    "Lean back slightly keeping spine straight.",
+    "Lift your feet off the floor.",
+    "Straighten your legs and extend arms forward.",
+    "Balance on sitting bones while breathing steadily."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "paripurna_navasana"
+}

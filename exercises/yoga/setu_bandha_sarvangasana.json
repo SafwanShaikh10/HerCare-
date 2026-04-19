@@ -1,0 +1,19 @@
+{
+  "name": "Setu Bandha Sarvangasana",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["glutes"],
+  "secondaryMuscles": ["lower back", "hamstrings"],
+  "instructions": [
+    "Lie on your back with knees bent.",
+    "Place feet flat on floor hip-width apart.",
+    "Press into feet and lift hips upward.",
+    "Clasp hands beneath your back if comfortable.",
+    "Hold and breathe before lowering slowly."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "setu_bandha_sarvangasana"
+}

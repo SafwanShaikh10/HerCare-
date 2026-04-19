@@ -1,0 +1,19 @@
+{
+  "name": "Parighasana",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["obliques"],
+  "secondaryMuscles": ["hamstrings", "hip flexors"],
+  "instructions": [
+    "Kneel upright and extend one leg to the side.",
+    "Inhale and raise the arm on the same side as extended leg.",
+    "Exhale and lean sideways over the extended leg.",
+    "Keep chest open and spine long.",
+    "Hold and switch sides."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "parighasana"
+}   

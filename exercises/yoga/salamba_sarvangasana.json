@@ -1,0 +1,19 @@
+{
+  "name": "Salamba Sarvangasana",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["shoulders"],
+  "secondaryMuscles": ["abdominals", "lower back"],
+  "instructions": [
+    "Lie on your back.",
+    "Lift your legs upward.",
+    "Support your lower back with your hands.",
+    "Raise hips and stack legs vertically.",
+    "Keep neck neutral and breathe steadily."
+  ],
+  "category": "balance",
+  "images": ["", ""],
+  "id": "salamba_sarvangasana"
+}

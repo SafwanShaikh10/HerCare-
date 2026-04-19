@@ -1,0 +1,19 @@
+{
+  "name": "Upavistha Konasana",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["hamstrings"],
+  "secondaryMuscles": ["adductors", "lower back"],
+  "instructions": [
+    "Sit with legs extended wide apart.",
+    "Flex your feet and press thighs toward floor.",
+    "Inhale and lengthen spine upward.",
+    "Exhale and hinge forward from hips.",
+    "Keep back long and breathe steadily."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "upavistha_konasana"
+}

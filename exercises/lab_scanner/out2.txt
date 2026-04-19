@@ -1,0 +1,7 @@
+y_center: 57.5, text: 'ANTIMULLERIAN HORMONE(AMH):'
+y_center: 59.0, text: '8.64 ng/mL'
+y_center: 273.0, text: 'Antimullerian hormone (AMH) , also known as mullerian-inhibiting substance_'
+y_center: 273.0, text: 'is produced by ovarian granulosa cells in females: AMH levels'
+y_center: 290.0, text: 'serum level of AMH strongly correlates with antral follicle count and reflects the size of'
+y_center: 305.0, text: 'High AMH levels (>6.80) predicts- Ovarian hyperstimulation syndrome'
+y_center: 418.5, text: 'AMH'

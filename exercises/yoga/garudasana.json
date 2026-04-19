@@ -1,0 +1,19 @@
+{
+  "name": "Garudasana",
+  "force": "static",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["quadriceps"],
+  "secondaryMuscles": ["shoulders", "calves"],
+  "instructions": [
+    "Stand tall and bend your knees slightly.",
+    "Wrap one leg over the other.",
+    "Cross your arms and press palms together.",
+    "Sit deeper while keeping your spine upright.",
+    "Hold and breathe before switching sides."
+  ],
+  "category": "balance",
+  "images": ["", ""],
+  "id": "garudasana"
+}

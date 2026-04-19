@@ -1,0 +1,19 @@
+{
+  "name": "Vasisthasana",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["shoulders"],
+  "secondaryMuscles": ["obliques", "abdominals"],
+  "instructions": [
+    "Start in plank position.",
+    "Shift weight onto one hand and outer edge of foot.",
+    "Stack feet and lift opposite arm upward.",
+    "Keep body in one straight line.",
+    "Engage core and breathe steadily before switching sides."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "vasisthasana"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Pincha Mayurasana",
+  "force": "push",
+  "level": "advanced",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["shoulders"],
+  "secondaryMuscles": ["abdominals", "triceps"],
+  "instructions": [
+    "Begin on your forearms.",
+    "Lift hips into Dolphin Pose.",
+    "Walk feet closer to elbows.",
+    "Kick one leg up followed by the other.",
+    "Balance vertically while engaging core."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "pincha_mayurasana"
+}

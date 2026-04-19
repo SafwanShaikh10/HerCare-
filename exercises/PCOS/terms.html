@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms & Conditions - HerCare+</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Playfair Display', serif;
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 50%, #ffecd2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 20px 60px rgba(255, 105, 180, 0.2);
+            width: 100%;
+            max-width: 600px;
+            text-align: center;
+            border: 2px solid rgba(255, 182, 193, 0.4);
+        }
+
+        h1 {
+            background: linear-gradient(135deg, #ff6b9d 0%, #c94b7a 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-size: 2.2em;
+            margin-bottom: 10px;
+        }
+
+        p.subtitle {
+            color: #8b5a6f;
+            margin-bottom: 25px;
+        }
+
+        .terms-box {
+            max-height: 350px;
+            overflow-y: auto;
+            background: #fff5f8;
+            border: 2px solid rgba(255, 182, 193, 0.4);
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 20px;
+            font-size: 0.9em;
+            color: #6b4050;
+            line-height: 1.6;
+            text-align: left;
+        }
+
+        .terms-box::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        .terms-box::-webkit-scrollbar-track {
+            background: #fce4ec;
+            border-radius: 4px;
+        }
+
+        .terms-box::-webkit-scrollbar-thumb {
+            background: #f48fb1;
+            border-radius: 4px;
+        }
+
+        .terms-box p {
+            margin-bottom: 10px;
+        }
+
+        .terms-box .terms-heading {
+            font-weight: bold;
+            color: #c94b7a;
+            margin-bottom: 12px;
+            font-size: 1.1em;
+        }
+
+        .terms-box ol {
+            padding-left: 20px;
+            margin-bottom: 15px;
+        }
+
+        .terms-box ol li {
+            margin-bottom: 8px;
+        }
+
+        .terms-checkbox-container {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 15px;
+            background: linear-gradient(135deg, #fff0f5, #fce4ec);
+            border-radius: 12px;
+            border: 2px solid rgba(255, 105, 180, 0.2);
+            cursor: pointer;
+            transition: all 0.3s;
+            text-align: left;
+            margin-bottom: 20px;
+        }
+
+        .terms-checkbox-container:hover {
+            border-color: rgba(255, 105, 180, 0.5);
+            box-shadow: 0 2px 10px rgba(255, 105, 180, 0.1);
+        }
+
+        .terms-checkbox-container input[type="checkbox"] {
+            width: 22px;
+            height: 22px;
+            min-width: 22px;
+            margin-top: 2px;
+            accent-color: #c94b7a;
+            cursor: pointer;
+        }
+
+        .terms-checkbox-container label {
+            font-size: 0.95em;
+            color: #8b5a6f;
+            cursor: pointer;
+            font-weight: bold;
+            line-height: 1.4;
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(135deg, #ff6b9d 0%, #c94b7a 100%);
+            color: white;
+            border: none;
+            border-radius: 15px;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: transform 0.3s, opacity 0.3s;
+            font-weight: bold;
+        }
+
+        button:hover:not(:disabled) {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(255, 105, 180, 0.3);
+        }
+
+        button:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            background: #d3d3d3;
+        }
+
+        .btn-cancel {
+            background: transparent;
+            color: #c94b7a;
+            border: 2px solid #c94b7a;
+            margin-top: 15px;
+        }
+
+        .btn-cancel:hover {
+            background: #fff0f5;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Terms & Conditions</h1>
+        <p class="subtitle">Please review and accept our policies to continue.</p>
+
+        <div class="terms-box">
+            <p>By using the Secure Vault feature and uploading your data (including medical reports, prescriptions, and chat interactions), you agree to the following:</p>
+            <ol>
+                <li>You authorize this application to connect to your Google Drive and create a folder named "Vault", with subfolders such as "Reports" and "Prescriptions".</li>
+                <li>You consent to all uploaded documents (reports, prescriptions, and related health files) being encrypted using strong industry-standard encryption before storage.</li>
+                <li>All uploaded files are stored only in your own Google Drive in encrypted form. The application does not store unencrypted copies of your documents on its servers.</li>
+                <li>Your personal details and health-related information handled by the application are processed in encrypted form wherever applicable.</li>
+                <li>Chats and interactions with in-app bots, where applicable, are handled with appropriate security measures and are not shared with unauthorized parties.</li>
+                <li>Files and data can be accessed or viewed only through this application after secure authorization and temporary decryption.</li>
+                <li>You understand that deleting files from Google Drive or revoking Drive access may prevent you from viewing them within the application.</li>
+                <li>You are responsible for maintaining the security of your Google account, device, and login credentials.</li>
+                <li>While strong security and encryption practices are used, no digital system can be guaranteed to be completely secure. You acknowledge that, in rare cases, data breaches or leakage may occur due to factors beyond the application's control, and that you have been informed of this risk in advance.</li>
+            </ol>
+            <p class="terms-heading">By clicking "I Agree", you confirm that:</p>
+            <p>• You understand how your documents, chats, and personal details are handled and protected.</p>
+            <p>• You voluntarily consent to the encrypted processing and storage of your data as described above.</p>
+        </div>
+
+        <div class="terms-checkbox-container" onclick="document.getElementById('termsCheckbox').click()">
+            <input type="checkbox" id="termsCheckbox" onclick="event.stopPropagation()">
+            <label for="termsCheckbox" onclick="event.stopPropagation()">I agree to the Secure Vault terms and consent to my reports, chats, and personal data being securely encrypted and processed by the application.</label>
+        </div>
+
+        <button type="button" id="continueBtn" disabled>Continue</button>
+        <button type="button" class="btn-cancel" onclick="cancelAndGoBack()">Cancel</button>
+    </div>
+
+    <script>
+        // 1. Security Check: If they opened terms.html directly, kick them out.
+        const method = sessionStorage.getItem("login_method");
+        if (!method) {
+            window.location.href = "/login.html";
+        }
+
+        const termsCheckbox = document.getElementById('termsCheckbox');
+        const continueBtn = document.getElementById('continueBtn');
+
+        // UX: Disable button until checkbox is checked
+        termsCheckbox.addEventListener('change', function() {
+            continueBtn.disabled = !this.checked;
+        });
+
+        // Continue Logic
+        continueBtn.addEventListener('click', function() {
+            if (!termsCheckbox.checked) {
+                alert("Please accept Terms & Conditions to continue.");
+                return;
+            }
+
+            // Cleanly clear sessionStorage immediately after use (for passwordless redirect loop safety)
+            const chosenMethod = sessionStorage.getItem("login_method");
+            sessionStorage.removeItem("login_method"); // Clear method
+            
+            if (chosenMethod === "google") {
+                // Redirect directly to backend Google auth (Consent is implicit here)
+                window.location.href = "/auth/google";
+            } else if (chosenMethod === "email" || chosenMethod === "register") {
+                // Set the accepted flag so login.html knows consent was granted
+                sessionStorage.setItem("terms_accepted", "true");
+                // Send back to login.html to submit the form / re-enter password
+                window.location.href = "/login.html?reenter=true";
+            } else {
+                window.location.href = "/login.html";
+            }
+        });
+
+        function cancelAndGoBack() {
+            sessionStorage.clear(); // Clear everything
+            window.location.href = "/login.html";
+        }
+    </script>
+</body>
+
+</html>

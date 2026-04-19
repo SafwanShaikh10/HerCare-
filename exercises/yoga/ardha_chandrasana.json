@@ -1,0 +1,28 @@
+{
+  "name": "Ardha Chandrasana",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "glutes",
+    "hamstrings"
+  ],
+  "secondaryMuscles": [
+    "obliques",
+    "shoulders"
+  ],
+  "instructions": [
+    "Start in Triangle Pose with your right foot forward.",
+    "Bend your front knee slightly and place your right hand on the floor in front of your foot.",
+    "Lift your back leg parallel to the floor while straightening your standing leg.",
+    "Extend your left arm toward the ceiling and open your chest.",
+    "Maintain balance with steady breathing, then switch sides."
+  ],
+  "category": "balance",
+  "images": [
+    "",
+    ""
+  ],
+  "id": "ardha_chandrasana"
+}

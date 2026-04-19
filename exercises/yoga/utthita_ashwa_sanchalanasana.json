@@ -1,0 +1,19 @@
+{
+  "name": "Utthita Ashwa Sanchalanasana",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["hip flexors"],
+  "secondaryMuscles": ["quadriceps", "glutes"],
+  "instructions": [
+    "Start in a low lunge with front knee aligned over ankle.",
+    "Keep back leg extended straight with toes tucked or top of foot down.",
+    "Lift your torso upright and engage your core.",
+    "Place hands on hips or raise arms overhead.",
+    "Press hips gently forward while breathing steadily."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "utthita_ashwa_sanchalanasana"
+}

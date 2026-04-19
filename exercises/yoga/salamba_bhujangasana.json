@@ -1,0 +1,19 @@
+{
+  "name": "Salamba Bhujangasana",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": ["lower back"],
+  "secondaryMuscles": ["shoulders", "abdominals"],
+  "instructions": [
+    "Lie on your stomach with forearms on the floor.",
+    "Align elbows under shoulders.",
+    "Press forearms down and lift your chest.",
+    "Keep hips grounded and shoulders relaxed.",
+    "Hold while breathing steadily."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "salamba_bhujangasana"
+}   

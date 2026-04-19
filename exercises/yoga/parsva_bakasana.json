@@ -1,0 +1,19 @@
+{
+  "name": "Parsva Bakasana",
+  "force": "push",
+  "level": "advanced",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["shoulders"],
+  "secondaryMuscles": ["triceps", "abdominals", "obliques"],
+  "instructions": [
+    "Begin in a squat position.",
+    "Twist your torso to one side.",
+    "Place both palms on the floor.",
+    "Rest your thighs on your upper arms.",
+    "Shift weight forward and lift feet off the floor."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "parsva_bakasana"
+}

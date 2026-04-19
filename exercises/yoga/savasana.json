@@ -1,0 +1,19 @@
+{
+  "name": "Savasana",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": [],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Lie flat on your back.",
+    "Let arms rest beside your body with palms facing up.",
+    "Relax your legs and close your eyes.",
+    "Release all muscular tension.",
+    "Breathe naturally and remain still."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "savasana"
+}

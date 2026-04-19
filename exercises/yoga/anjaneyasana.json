@@ -1,0 +1,28 @@
+{
+  "name": "Anjaneyasana",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "quadriceps",
+    "hip flexors"
+  ],
+  "secondaryMuscles": [
+    "glutes",
+    "shoulders"
+  ],
+  "instructions": [
+    "Begin in a low lunge position with your right foot forward and left knee resting on the floor.",
+    "Align your front knee directly above your ankle.",
+    "Inhale and raise your arms overhead with palms facing each other.",
+    "Gently press your hips forward while keeping your torso upright.",
+    "Hold the pose with steady breathing, then switch sides."
+  ],
+  "category": "stretching",
+  "images": [
+    "",
+    ""
+  ],
+  "id": "anjaneyasana"
+}

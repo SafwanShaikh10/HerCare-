@@ -1,0 +1,26 @@
+{
+  "name": "Ananda Balasana",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "hip flexors"
+  ],
+  "secondaryMuscles": [
+    "lower back"
+  ],
+  "instructions": [
+    "Lie flat on your back and bring your knees toward your chest.",
+    "Grab the outer edges of your feet with your hands.",
+    "Open your knees wider than your torso and press your feet upward.",
+    "Keep your lower back pressed into the mat.",
+    "Gently rock side to side if desired while breathing deeply."
+  ],
+  "category": "stretching",
+  "images": [
+    "",
+    ""
+  ],
+  "id": "ananda_balasana"
+}

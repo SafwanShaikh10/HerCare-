@@ -1,0 +1,25 @@
+{
+  "name": "Bhujapidasana",
+  "force": "push",
+  "level": "advanced",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [
+    "abdominals",
+    "forearms",
+    "adductors"
+  ],
+  "instructions": [
+    "Begin in a low squat with feet slightly wider than hip-width.",
+    "Place your palms on the floor behind your heels.",
+    "Slide your shoulders under your thighs as high as possible.",
+    "Cross your ankles in front and shift your weight into your hands.",
+    "Lift your feet off the floor and balance while engaging your core."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "bhujapidasana"
+}

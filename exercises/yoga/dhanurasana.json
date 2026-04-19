@@ -1,0 +1,19 @@
+{
+  "name": "Dhanurasana",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["lower back"],
+  "secondaryMuscles": ["quadriceps", "shoulders", "abdominals"],
+  "instructions": [
+    "Lie flat on your stomach with arms beside your body.",
+    "Bend your knees and reach back to hold your ankles.",
+    "Inhale and lift your chest and thighs off the floor.",
+    "Pull your legs upward while keeping your core engaged.",
+    "Hold with steady breathing, then slowly release."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "dhanurasana"
+}

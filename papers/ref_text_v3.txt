@@ -1,0 +1,156 @@
+XAI-Driven Voice Analysis for Transparent Candidate Assessment in Job Interviews
+
+
+Trupthi Rao
+Dept. of CSE (AI&ML)
+Dayananda Sagar University        Bangalore, Karnataka, India
+trupthirao-aiml@dsu.edu.in
+
+Sinchana Benakatti
+Dept. of CSE (AI&ML)
+Dayananda Sagar University        Bangalore, Karnataka, India
+Bsinchana12@gmail.com
+Safwan Mohiddin Shaikh
+Dept. of CSE(AIML) 
+Dayananda Sagar University        Bangalore, Karnataka, India
+safwanshaikh3693@gmail.com  
+
+
+Prem
+Dept. of CSE (AI&ML)
+Dayananda Sagar University        Bangalore, Karnataka, India premmustari64@gmail.com Ravi S
+Dept. of CSE(AIML) 
+Dayananda Sagar University        Bangalore, Karnataka, India ravishashidhar12@gmail.com
+
+
+
+
+                                   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Introduction
+Job interviews play a key role in recruitment, but traditional evaluations often suffer from bias, subjectivity, and inconsistency. Recent advances in artificial intelligence have enabled automated interview systems that analyze speech and language to assess candidates. However, most existing solutions work as black boxes, offering scores without explaining how those scores are derived. This lack of transparency reduces trust and raises fairness concerns.
+
+To address this, we present an Explainable Voice-Based Job Interview Evaluator (XVB-JIE). The system analyzes both vocal delivery—such as tone, pitch, and fluency—and linguistic content, including relevance and coherence, to provide detailed assessments. Unlike conventional systems, XVB-JIE generates interpretable explanations, showing which features influenced the evaluation. This not only helps recruiters ensure fair decisions but also gives candidates actionable feedback for improvement.The main contributions of this work are a framework that integrates speech and language features for interview analysis,an 
+
+
+explainability layer that highlights the reasoning behind evaluation outcomes,an evaluation comparing the system’s performance with human interviewer judgments.This research demonstrates how explainable AI can make automated interview systems more transparent, trustworthy, and useful in recruitment and career development.
+
+Literature Review
+The extensive interdisciplinary literature on AI-driven recruitment provides a detailed analysis of the promising benefits and pressing challenges surrounding bias, fairness, transparency, and governance in hiring automation. Cassidy Pyle [1] reveals deep concerns from job seekers—especially marginalized groups—about emotion AI in asynchronous interviews, highlighting issues of fairness, invasive privacy concerns, and burdensome emotional labor. The study stresses the opaque and unchallengeable nature of AI decisions and recommends policymakers reconsider or remove emotion AI from hiring to uphold applicant dignity. Similarly, Ahuja [2] rigorously examines systematic demographic biases in large language model-based resume screening, noting that models not only reflect historical inequities but also amplify bias through superficial proxies such as document length and stylistic variations. This study advocates routine, rigorous bias audits and remediation to prevent the perpetuation of systemic inequity through AI hiring. From a legal standpoint, Robert Lee Poe [3] illuminates disjunctions between algorithmic fairness criteria and European non-discrimination legislation, cautioning that some model fairness goals risk creating unpermitted preferential treatment. He argues that enforceable, contextual, and transparent framework alignment is necessary for ethical and lawful AI-based recruitment. Technically, Kenan Kassab [4] demonstrates that AI detection of nonverbal cues such as facial expressions and head nods can effectively estimate personality traits relevant to hireability but warns against unfair penalties for culturally or neurologically diverse candidates. Cassidy Pyle’s later study [1] reports that AI-led interviews heighten candidates’ uncertainty and diminish social interaction quality, influencing speech and behaviors in ways that recruiters and models must consciously accommodate to prevent unfair judgments. Antonino Ferraro [5] evaluates speech-to-text engines for recruitment, identifying that open-source alternatives sometimes surpass commercial tools, especially in poor acoustic environments, underscoring the importance of repeated benchmarking and ethical selection to promote equitable candidate evaluation. Noir Alsubaie [6] applies SHAP-based explainable AI methods to reckon and mitigate bias in hiring models, achieving simultaneous improvements in demographic parity and predictive accuracy, underscoring XAI’s emerging role as a fairness enabler. Through controlled experiments, Lennart Hofeditz [7] shows that AI explanations reduce age and gender bias significantly but yield varied results in racial bias, indicating the critical necessity for context-sensitive and user-aware design in explainability tools. Gangesh Pathak [8] advances a modular GPT-4 powered, multi-agent recruitment platform that automates asynchronous interviewing and rubric-based candidate evaluation, reducing time-to-hire by 65%, with high alignment to expert human judgment, thus exemplifying fair, scalable AI recruitment solutions. Additional research [9] enhances speech emotion recognition systems by integrating feature enhancement and XAI techniques, improving the interpretability and robustness of soft skill assessments. Ethical inquiries [10] identify the risks of opacity and privacy invasion inherent to AI hiring systems, arguing for governance strategies rooted in transparency and human oversight to maintain accountability. Broad ecosystem analyses [11] underline the tension between automation efficiency and candidate trust, advocating for continuous monitoring, inclusive system design, and procedural fairness to foster equitable outcomes. Carlotta Rigotti [12] synthesizes technical, legal, and social perspectives on fairness, revealing insufficient legal safeguards against proxy and intersectional bias, and promoting participatory regulatory reform aligned with societal expectations. Alessandro Fabris [13] categorizes bias sources, fairness metrics, and mitigation methods, calling for multidisciplinary audits and adaptive policies that respond to evolving ethical and market realities. Dena F. Mujtaba [14] enumerates bias challenges and effective mitigation frameworks, emphasizing transparency, ongoing ethical auditing, and the irreplaceable role of human judgment in AI hiring. Contributions dating from [15] examine legal developments and trust dynamics entwined with privacy concerns, highlighting the urgency of ethical AI design and oversight to ensure sustained acceptance and candidate confidence. Lastly, [16] addresses complex intersectional discriminations within AI recruitment, advancing comprehensive frameworks to detect, evaluate, and mitigate layered biases, promoting truly inclusive algorithmic hiring practices. Industry reports from 2025 complement these scholarly insights by revealing that around 75% of top employers list AI fairness as a leading recruitment agenda, and organizations that implement robust bias mitigation strategies, diverse dataset curation, continuous auditing, XAI deployment, and structured human oversight report up to 30% growth in workforce diversity without sacrificing hiring speed or quality. Effective mitigation in practice includes removing sensitive or proxy features, screening for algorithmic disparate impact, embedding candidate-centered design to reduce stress and anxiety, and ensuring transparent feedback loops. The collective evidence underscores that fair and ethical AI-powered recruitment requires ongoing collaboration among technologists, HR professionals, legal experts, policymakers, and candidate communities to adapt and govern evolving AI tools responsively, balancing efficiency gains with societal equity and trust. As algorithmic hiring reshapes workforce selection, this multidisciplinary body of literature provides actionable frameworks, critiques, and technological approaches crucial for realizing truly equitable, transparent, and human-centered hiring systems fit for the future of work.
+
+
+Methodology
+In this study, we used a deep learning algorithm called Artificial Neural Networks (ANN) to classify astronomical objects. ANNs are computational models inspired by the human brain, made up of interconnected layers of neurons that process input data to generate outputs. These networks excel at complex pattern recognition tasks, making them an excellent choice for classifying stars, galaxies, and quasars
+based on their spectral features
+
+Within the neural network, every neuron receives an input value that is scaled by its specific weight, influencing the significance of that input. This calculation is iterated across all neurons within the layer. The outputs of these multiplicative operations are aggregated, and the resultant sum undergoes processing through the neuron's activation function. This function introduces non-linear characteristics into the model, facilitating its ability to discern intricate patterns and connections within the data. Through this iterative process, the weighted sums are transformed into output values that propagate onward through subsequent layers, ultimately culminating in the final output of the network.
+
+
+Fig 1. ANN architecture for the Data.
+
+In the depicted Artificial Neural Network (ANN) diagram, the architecture consists of several layers, each with a specific role in processing the input data and generating the final output. Here's a detailed explanation of each component:
+Input Layer: The input layer consists of 14 neurons, each representing one of the 14 selected features from the dataset. These features might include various astronomical measurements and characteristics relevant to the classification task. The input layer serves as the entry point for the data into the network.
+Hidden Layers: This layer consists of 32 neurons. It receives the 14 input features and processes them using the ReLU activation function. ReLU introduces non-linearity into the model, allowing it to learn complex patterns in the data by activating only the positive values and setting negative values to zero.  Similarly, the 2nd hidden layer is also equipped with 32 neurons and uses the ReLU activation function. It further refines the features extracted by the 1st hidden layer, enabling the network to capture more intricate relationships and dependencies within the data.
+Output Layer: The result consists of 3 neurons, corresponding to the three classes: star, galaxy, and quasar. Since this is a multi-class classification problem, the softmaxan activation function is used onthe output layer. Softmax converts the output values into probabilities, ensuring that the sum of the probabilities across all classes is equal to one. Each neuron in the final the layer indicates the likelihood that the input data falls into one of three classes. The class with the highest probability is chosen as the predicted class.
+Loss Function: We used categorical cross-entropy loss, suitable for multi-class classification tasks. This function measures the model's performanceby matching the predicted class probabilities to the actual class labels.
+Best Performing Optimizer: Adam is an optimization algorithm that calculates adaptive learning rates for each parameter. It merges the benefits of two other stochastic gradient descent extensions, AdaGrad and RMSprop. It keeps two moving averages: one of the gradients and one of the squared gradients. These averages adjust the learning rate, making it effective and suitable for problems with sparse gradients and noisy data.
+
+Before applying and training our model on the dataset, we undertook several preprocessing steps to ensure that the data was in the optimal format for our Artificial Neural Network (ANN). These preprocessing steps are crucial for improving the model's performance and computational efficiency.
+
+Reordering Columns
+The initial step involved rearranging the dataset so that the output column named 'class' was shifted to the last column index. This reordering facilitated easier computation and handling of the data during the training process. Ensuring the target variable was consistently positioned made the subsequent data manipulation and model training processes more streamlined and less prone to errors.
+
+ One-Hot Encoding
+To prepare the output column for model training, we applied one-hot encoding. The 'class' column, originally containing categorical values (star, galaxy, quasar), was transformed into an integer format. One-hot encoding converted these categorical the labels were encoded into a binary matrix format, with each class being represented by its own distinct binary vector. This conversion enabled the neural network to interpret categorical data numerically, which was crucial for performing the classification task.
+
+ Dropping Unnecessary Columns
+We identified and removed unnecessary columns, such as `ID` and `Date`. These columns did not contribute any valuable information for the classification of the celestial objects and were therefore deemed redundant. By dropping these columns, we effectively reduced the dataset size, which in turn increased the computational speed and efficiency of the model training process. Streamlining the dataset in this manner also helped in focusing the model on the most relevant features.
+
+ Handling Misclassified Instances
+During the preprocessing phase, we encountered some instances within the dataset that were misclassified. These instances were carefully reviewed and corrected to ensure the integrity and accuracy of the data. Addressing misclassified instances was essential to train a robust model, since errors in the training data may result in subpar model performance and inaccurate classifications.
+By systematically preprocessing the data through these steps, we ensured that our dataset was clean, well-structured, and ready for effective training of the ANN model. This thorough preprocessing laid the foundation for the model to learn efficiently and achieve high accuracy in classifying stars, galaxies, and quasars.
+
+ResultS
+Following preprocessing, we applied the previously described ANN model to the dataset using various optimizers. The table below shows the accuracies we achieved with each optimizer:
+
+TABLE I.     Various Optimizers used in ANN
+
+
+The results presented in the table demonstrate that the Adam optimizer outperformed all other tested optimizers, achieving an accuracy of 97% for our model. This high level of accuracy indicates that Adam's adaptive learning rate and efficient handling of sparse gradients are particularly well-suited for our dataset. The superior performance of the Adam optimizer highlights its ability to effectively navigate the optimization landscape, leading to better convergence and more accurate classification of stellar objects as stars, galaxies, or quasars.
+In our model optimization process, we explored the implementation of dropouts using the Adam optimizer, which had demonstrated the best performance in preliminary tests. Dropouts were applied strategically at various points in the model to assess their impact on accuracy. 
+Specifically, we experimented with adding dropouts in the input layer, the hidden layers, and a combination of both input and hidden layers. When dropouts were applied only to the hidden layers, the model achieved an impressive accuracy of 97.0%. However, introducing dropouts in both the input and hidden layers resulted in a significant drop in performance, with accuracy decreasing to 91.06%. Applying dropouts solely to the input layer yielded an accuracy of 94.76%.
+ 
+TABLE II.     Dropouts implemented at various locations
+
+
+
+These results indicate that our model's performance was optimal without the use of dropouts when employing the Adam optimizer. The drop in accuracy with dropouts suggests that, for our specific architecture and dataset, the model benefits more from the inherent regularization provided by Adam, without the additional regularization from dropouts. Therefore, we concluded that the best-performing configuration was achieved by not implementing dropouts, thereby allowing the model to maintain its high accuracy and stability.
+
+
+Fig. 2. ROC curve for the ANN model.
+
+The Receiver Operating Characteristic (ROC) curve is a graphical tool for assessing the performance of a classification model, plotting the True Positive Rate against the False Positive Rate (FPR) at various threshold settings, providing insights into the model's ability to distinguish between classes.
+In this study, the ROC curve was plotted to assess the performance of the ANN model in classifying stellar objects into stars, galaxies, and quasars. The curve was generated for each class, illustrating the trade-offs between sensitivity (true positive rate) and specificity (1 - false positive rate).
+ TPR measures the proportion of actual positives correctly identified by the model. FPR measures the proportion of actual negatives incorrectly classified as positives. The ROC curve for the Adam-optimized ANN model is closer to the top-left corner of the graph, indicating a high true positive rate and a low false positive rate. This signifies that the model has excellent discriminatory power, effectively distinguishing between stars, galaxies, and quasars.
+The Area Under the ROC Curve (AUC) is a single scalar value summarizing the overall performance of the classifier. An AUC of 1 represents a perfect model, while an AUC of 0.5 indicates no discriminative ability (equivalent to random guessing). The ANN model with the Adam optimizer achieved a high AUC, reflecting its robustness and reliability in classification tasks.
+By examining different points along the ROC curve, one can determine the optimal threshold for classifying an object as a star, galaxy, or quasar. The chosen threshold impacts the trade-off between sensitivity and specificity, allowing for adjustments based on the specific requirements of the classification task.
+In conclusion, the ROC curve for the ANN model optimized with Adam demonstrates superior performance, with a high true positive rate and low false positive rate, further validating the model's effectiveness in classifying stellar objects accurately.
+
+
+
+
+Fig. 3. LOSS VS. Accuracy graph without dropout.
+
+This is a loss versus accuracy graph plotted without the implementation of dropouts in the model. The graph provides a visual representation of the model's performance across epochs during training. On the x-axis, we have the number of epochs, which indicates the training iterations, and on the y-axis, we have two metrics: loss and accuracy. 
+The loss curve depicts the model's error rate over time, showing how well the model is learning to minimize mistakes. A decreasing loss curve indicates that the model is effectively learning from the data, as it makes fewer errors with each epoch. Conversely, the accuracy curve represents the proportion of correct predictions made by the model. 
+An increasing accuracy curve signifies that the model's predictive capabilities are improving as training progresses.
+In this graph, without the introduction of dropouts, the model is able to fully leverage the power of the Adam optimizer. This configuration allows the model to capture complex patterns in the data without the interference of random neuron deactivation, which dropouts introduce.
+ The absence of dropouts can lead to faster convergence and higher final accuracy, as evidenced by the smooth trajectory of the accuracy curve rising towards higher values and the loss curve descending towards lower values. The steady improvement in these curves demonstrates that the model is not only learning effectively but also generalizing well to the training data, thereby reinforcing our decision to avoid dropouts for optimal performance.
+
+conclusion and Discussion
+In this study, we explored the application of Artificial Neural Networks (ANNs) in deep learning for stellar multi classification. By leveraging ANNs, we achieved significant advancements in accurately classifying stellar types based on spectral data. Our findings demonstrate that ANNs can effectively handle the complexity and nuances of stellar spectra, surpassing traditional classification methods in accuracy and efficiency. Through extensive experimentation and validation, we observed that the deep learning approach not only excels in distinguishing between different stellar classes but also provides insights into the underlying spectral features crucial for classification. This capability is particularly valuable for large-scale astronomical surveys where automated and precise classification of stellar types is essential. Furthermore, our results underscore the potential of ANNs to contribute to broader astrophysical studies, facilitating deeper insights into stellar evolution, population distributions, and environmental influences. The ability to classify stars with high accuracy using deep learning models opens new avenues for exploring complex astrophysical phenomena and refining our understanding of the universe. Looking ahead, continued advancements in neural network architectures, coupled with increasing availability of large-scale spectral datasets, promise further enhancements in stellar classification accuracy and robustness. Future research directions may focus on integrating additional data modalities, refining model interpretability, and extending the application of deep learning to address emerging challenges in astrophysics .In conclusion, our study highlights the transformative potential of deep learning, particularly ANNs, in advancing stellar multi classification and advancing our understanding of celestial objects and their evolutionary pathways .This conclusion encapsulates the achievements, implications, and future directions of using ANNs for stellar multi classification in deep learning research.
+References
+[1] Pyle, C., Roemmich, K., & Andalibi, N. (2024). US job-seekers' organizational justice perceptions of emotion AI-enabled interviews. Proceedings of the ACM on human-computer interaction, 8(CSCW2), 1-42.
+[2] Derous, E., & Ryan, A. M. (2019). When your resume is (not) turning you down: Modelling ethnic bias in resume screening. Human Resource Management Journal, 29(2), 113-130.
+[3 Robert Lee Poe and Soumia Zohra El Mestari. 2024. The Conflict Between Algorithmic Fairness and Non-Discrimination: An Analysis of Fair Automated Hiring. In Proceedings of the 2024 ACM Conference on Fairness, Accountability, and Transparency (FAccT '24). Association for Computing Machinery, New York, NY, USA, 1907–1916.
+[4] Kassab, K., & Kashevnik, A. (2024). Personality Traits Estimation Based on Job Interview Video Analysis: Importance of Human Nonverbal Cues Detection. Big Data and Cognitive Computing, 8(12), 173.
+[5] Ferraro, A., Galli, A., La Gatta, V., & Postiglione, M. (2023). Benchmarking open source and paid services for speech to text: an analysis of quality and input variety. Frontiers in big Data, 6, 1210559.
+[6] Alsubaie, N., & Aleisa, N. (2025). Mitigating bias in AI Model using eXplainable AI in Terms of Hiring Process in the Industry. IEEE Access.
+[7] Hofeditz, L., Clausen, S., Rieß, A., Mirbabaie, M., & Stieglitz, S. (2022). Applying XAI to an AI-based system for candidate management to mitigate bias and discrimination in hiring. Electronic Markets, 32(4), 2207-2233. 
+[8] Pathak, G., & Pandey, D. (2025). AI Agents in Recruitment: A Multi-Agent System for Interview, Evaluation, and Candidate Scoring. Evaluation, and Candidate Scoring (May 01, 2025).
+[9] Leygue, T., Sabourin, A., Bolzmacher, C., Bouchigny, S., Anastassova, M., & Pham, Q. C. (2025). Explainable speech emotion recognition through attentive pooling: insights from attention-based temporal localization. arXiv preprint arXiv:2506.15754.
+[10] Ai-Driven Recruitment: Opportunities And Ethical Challenges In 2025. (2025). International Journal of Environmental Sciences, 3144-3151
+[11] Praveen, R., Sai Ram Gopal Peri, S. S., Labde, V. V., Gudimella, A., Hundekari, S. & Shrivastava, A. (2025). AI in Talent Acquisition Enhancing Diversity and Reducing Bias. Journal of Marketing & Social Research, 2(3), 13-27.
+[12] Rigotti, C., & Fosch-Villaronga, E. (2024). Fairness, AI & recruitment. Computer Law & Security Review, 53, 105966.
+[13] Fabris, A., Baranowska, N., Dennis, M. J., Graus, D., Hacker, P., Saldivar, J., ... & Biega, A. J. (2025). Fairness and bias in algorithmic hiring: A multidisciplinary survey. ACM Transactions on Intelligent Systems and Technology, 16(1), 1-54. 
+[14] Mujtaba, D. F., & Mahapatra, N. R. (2024). Fairness in AI-driven recruitment: Challenges, metrics, methods, and future directions. arXiv preprint arXiv:2405.19699.
+[15] Papagiannidis, E., Mikalef, P., & Conboy, K. (2025). Responsible artificial intelligence governance: A review and research framework. The Journal of Strategic Information Systems, 34(2), 101885.
+[16] Webster, K. T. (2025). Fairness Is Not Enough: Auditing Competence and Intersectional Bias in AI-powered Resume Screening. arXiv preprint arXiv:2507.11548.
+
+
+
+
+
+

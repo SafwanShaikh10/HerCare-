@@ -1,0 +1,19 @@
+{
+  "name": "Krounchasana",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["hamstrings"],
+  "secondaryMuscles": ["abdominals"],
+  "instructions": [
+    "Sit with one leg bent and the other extended upward.",
+    "Hold the raised foot with both hands.",
+    "Straighten your lifted leg as much as possible.",
+    "Keep your spine tall and engaged.",
+    "Hold and breathe before switching sides."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "krounchasana"
+}

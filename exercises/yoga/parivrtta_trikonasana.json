@@ -1,0 +1,19 @@
+{
+  "name": "Parivrtta Trikonasana",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["hamstrings"],
+  "secondaryMuscles": ["obliques", "glutes", "lower back"],
+  "instructions": [
+    "Stand with feet wide apart.",
+    "Turn one foot forward and the other slightly inward.",
+    "Reach opposite hand toward the front foot.",
+    "Extend the other arm upward and twist your torso.",
+    "Keep legs straight and hold before switching sides."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "parivrtta_trikonasana"
+}

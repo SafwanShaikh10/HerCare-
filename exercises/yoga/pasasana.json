@@ -1,0 +1,19 @@
+{
+  "name": "Pasasana",
+  "force": "pull",
+  "level": "advanced",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["obliques"],
+  "secondaryMuscles": ["quadriceps", "lower back"],
+  "instructions": [
+    "Squat with feet together.",
+    "Twist your torso to one side.",
+    "Wrap one arm around your legs.",
+    "Clasp hands behind your back if possible.",
+    "Hold the twist and breathe steadily."
+  ],
+  "category": "balance",
+  "images": ["", ""],
+  "id": "pasasana"
+}

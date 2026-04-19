@@ -1,0 +1,24 @@
+{
+  "name": "Balasana",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "lower back"
+  ],
+  "secondaryMuscles": [
+    "shoulders",
+    "glutes"
+  ],
+  "instructions": [
+    "Kneel on the floor and sit back on your heels.",
+    "Lower your torso forward between your thighs.",
+    "Extend your arms forward or place them beside your body.",
+    "Rest your forehead on the mat.",
+    "Breathe deeply and relax."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "balasana"
+}

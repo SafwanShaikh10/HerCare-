@@ -1,0 +1,19 @@
+{
+  "name": "Salabhasana",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": ["lower back"],
+  "secondaryMuscles": ["glutes", "hamstrings"],
+  "instructions": [
+    "Lie face down with arms beside you.",
+    "Inhale and lift chest and legs off floor.",
+    "Keep arms reaching back.",
+    "Engage lower back and glutes.",
+    "Hold briefly then lower slowly."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "salabhasana"
+}

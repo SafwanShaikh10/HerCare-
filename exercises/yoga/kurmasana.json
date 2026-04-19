@@ -1,0 +1,19 @@
+{
+  "name": "Kurmasana",
+  "force": "pull",
+  "level": "advanced",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["hamstrings"],
+  "secondaryMuscles": ["lower back", "shoulders"],
+  "instructions": [
+    "Sit with legs extended wide.",
+    "Bend forward and slide your arms under your knees.",
+    "Extend your arms outward.",
+    "Lower your chest toward the floor.",
+    "Hold with steady breathing."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "kurmasana"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Makarasana",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": ["lower back"],
+  "secondaryMuscles": [],
+  "instructions": [
+    "Lie on your stomach.",
+    "Fold your arms and rest your forehead on them.",
+    "Relax your legs and allow heels to fall outward.",
+    "Release tension in your lower back.",
+    "Breathe deeply and relax."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "makarasana"
+}

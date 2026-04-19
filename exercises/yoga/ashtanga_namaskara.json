@@ -1,0 +1,25 @@
+{
+  "name": "Ashtanga Namaskara",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "chest"
+  ],
+  "secondaryMuscles": [
+    "triceps",
+    "shoulders",
+    "abdominals"
+  ],
+  "instructions": [
+    "Start in a plank position.",
+    "Lower your knees to the floor.",
+    "Lower your chest and chin to the mat while keeping hips slightly lifted.",
+    "Keep elbows close to your body.",
+    "Press into your hands to transition into the next pose."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "ashtanga_namaskara"
+}

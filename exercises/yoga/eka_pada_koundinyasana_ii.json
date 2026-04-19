@@ -1,0 +1,19 @@
+{
+  "name": "Eka Pada Koundinyasana II",
+  "force": "push",
+  "level": "advanced",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["shoulders"],
+  "secondaryMuscles": ["triceps", "abdominals"],
+  "instructions": [
+    "Begin in a lunge with hands on the floor.",
+    "Place your front thigh over your upper arm.",
+    "Lean forward shifting weight into your palms.",
+    "Lift your back leg straight behind you.",
+    "Balance steadily while engaging your core."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "eka_pada_koundinyasana_ii"
+}

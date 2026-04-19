@@ -1,0 +1,19 @@
+{
+  "name": "Eka Pada Rajakapotasana II",
+  "force": "pull",
+  "level": "advanced",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["quadriceps"],
+  "secondaryMuscles": ["hip flexors", "shoulders"],
+  "instructions": [
+    "Enter Pigeon Pose.",
+    "Bend your back knee and reach back to hold your foot.",
+    "Lift your chest and gently draw the foot toward your head.",
+    "Keep hips squared and core engaged.",
+    "Hold steadily before releasing."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "eka_pada_rajakapotasana_ii"
+}

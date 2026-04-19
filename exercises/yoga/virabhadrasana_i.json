@@ -1,0 +1,19 @@
+{
+  "name": "Virabhadrasana I",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["quadriceps"],
+  "secondaryMuscles": ["glutes", "shoulders"],
+  "instructions": [
+    "Step one foot forward into a lunge.",
+    "Turn back foot slightly inward.",
+    "Bend front knee to 90 degrees.",
+    "Raise arms overhead with palms facing each other.",
+    "Square hips forward and breathe steadily."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "virabhadrasana_i"
+}

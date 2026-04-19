@@ -1,0 +1,26 @@
+[
+  {
+    "userId": "3a724d05-1298-4f7a-9f64-385cc7f1c988",
+    "token": "a98bd64e18b24959f297e2b4209f4e5bdfcdd86a739499015f5f8261ba36802c",
+    "status": "APPROVED",
+    "expires": 1772199340008
+  },
+  {
+    "userId": "8dcae368-e7de-4f98-800b-26b73f806549",
+    "token": "295b6eb5860a3e49384ed771529c1e5b3d1a43a5fc35727ad6f00359cc4b2a93",
+    "status": "PENDING",
+    "expires": 1772199859715
+  },
+  {
+    "userId": "8dcae368-e7de-4f98-800b-26b73f806549",
+    "token": "f16153621a9818501eac3077bae636d1e5abd7912a0c05137be314806b42cc93",
+    "status": "PENDING",
+    "expires": 1772201150988
+  },
+  {
+    "userId": "8dcae368-e7de-4f98-800b-26b73f806549",
+    "token": "6238fe963680bb614b78a71fce8ccb79c7ff9d46a404d291a98941d927b277e7",
+    "status": "PENDING",
+    "expires": 1772203009641
+  }
+]

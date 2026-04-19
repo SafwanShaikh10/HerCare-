@@ -1,0 +1,24 @@
+{
+  "name": "Dandasana",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "hip flexors"
+  ],
+  "secondaryMuscles": [
+    "abdominals",
+    "lower back"
+  ],
+  "instructions": [
+    "Sit on the floor with legs extended straight in front of you.",
+    "Flex your feet and press your thighs into the floor.",
+    "Place your palms beside your hips.",
+    "Lengthen your spine and sit upright.",
+    "Engage your core and breathe steadily."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "dandasana"
+}

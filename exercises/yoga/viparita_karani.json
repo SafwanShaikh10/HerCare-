@@ -1,0 +1,19 @@
+{
+  "name": "Viparita Karani",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": [],
+  "secondaryMuscles": ["hamstrings", "lower back"],
+  "instructions": [
+    "Sit sideways next to a wall.",
+    "Lie back and swing your legs up against the wall.",
+    "Adjust hips close to wall comfortably.",
+    "Rest arms beside your body with palms upward.",
+    "Close eyes and breathe deeply."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "viparita_karani"
+}

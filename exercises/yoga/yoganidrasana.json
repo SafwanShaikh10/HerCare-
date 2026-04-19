@@ -1,0 +1,19 @@
+{
+  "name": "Yoganidrasana",
+  "force": "pull",
+  "level": "advanced",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["hamstrings"],
+  "secondaryMuscles": ["hip flexors", "lower back", "abdominals"],
+  "instructions": [
+    "Lie on your back with legs extended.",
+    "Lift one leg and guide it behind your head.",
+    "Repeat with the other leg, crossing ankles behind head.",
+    "Wrap arms around legs or clasp hands if possible.",
+    "Keep breathing slowly and avoid straining the neck."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "yoganidrasana"
+}

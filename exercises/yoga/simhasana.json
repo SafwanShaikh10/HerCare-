@@ -1,0 +1,19 @@
+{
+  "name": "Simhasana",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": ["neck"],
+  "secondaryMuscles": ["face muscles"],
+  "instructions": [
+    "Kneel and sit back on your heels.",
+    "Place palms on your knees.",
+    "Inhale deeply through your nose.",
+    "Exhale forcefully through your mouth while sticking out your tongue.",
+    "Open your eyes wide and repeat."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "simhasana"
+}

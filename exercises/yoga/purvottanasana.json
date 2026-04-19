@@ -1,0 +1,19 @@
+{
+  "name": "Purvottanasana",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["shoulders"],
+  "secondaryMuscles": ["glutes", "hamstrings"],
+  "instructions": [
+    "Sit with legs extended.",
+    "Place palms behind hips.",
+    "Press into hands and lift hips upward.",
+    "Point toes and keep chest lifted.",
+    "Hold with steady breathing."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "purvottanasana"
+}

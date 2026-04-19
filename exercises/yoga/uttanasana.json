@@ -1,0 +1,19 @@
+{
+  "name": "Uttanasana",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["hamstrings"],
+  "secondaryMuscles": ["calves", "lower back"],
+  "instructions": [
+    "Stand tall and hinge forward from hips.",
+    "Keep legs straight but not locked.",
+    "Allow head and neck to relax.",
+    "Place hands on floor, ankles, or shins.",
+    "Breathe steadily and release tension."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "uttanasana"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Chaturanga Dandasana",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "triceps"
+  ],
+  "secondaryMuscles": [
+    "chest",
+    "shoulders",
+    "abdominals"
+  ],
+  "instructions": [
+    "Start in a high plank position.",
+    "Shift slightly forward onto your toes.",
+    "Bend your elbows close to your ribs.",
+    "Lower your body until your upper arms are parallel to the floor.",
+    "Keep your core engaged and body in a straight line."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "chaturanga_dandasana"
+}

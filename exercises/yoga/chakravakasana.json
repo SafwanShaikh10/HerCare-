@@ -1,0 +1,23 @@
+{
+  "name": "Chakravakasana",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "lower back"
+  ],
+  "secondaryMuscles": [
+    "abdominals"
+  ],
+  "instructions": [
+    "Begin in tabletop position.",
+    "Extend your right leg straight back.",
+    "Reach your left arm forward at shoulder height.",
+    "Engage your core to maintain balance.",
+    "Hold briefly, then switch sides."
+  ],
+  "category": "balance",
+  "images": ["", ""],
+  "id": "chakravakasana"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Urdhva Hastasana",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["shoulders"],
+  "secondaryMuscles": ["abdominals", "quadriceps"],
+  "instructions": [
+    "Stand tall in Tadasana.",
+    "Inhale and raise both arms overhead.",
+    "Keep arms straight and palms facing each other.",
+    "Engage core and avoid arching lower back excessively.",
+    "Lengthen upward through fingertips while breathing evenly."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "urdhva_hastasana"
+}

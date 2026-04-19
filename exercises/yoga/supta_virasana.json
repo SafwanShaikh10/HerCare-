@@ -1,0 +1,19 @@
+{
+  "name": "Supta Virasana",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["quadriceps"],
+  "secondaryMuscles": ["hip flexors", "lower back"],
+  "instructions": [
+    "Begin in Virasana with knees together and feet beside hips.",
+    "Place hands behind you and slowly lean back onto your forearms.",
+    "If comfortable, lower your back fully to the floor while keeping knees grounded.",
+    "Keep thighs parallel and avoid letting knees widen.",
+    "Breathe deeply, then press into elbows to return slowly."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "supta_virasana"
+}

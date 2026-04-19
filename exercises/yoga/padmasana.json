@@ -1,0 +1,19 @@
+{
+  "name": "Padmasana",
+  "force": "static",
+  "level": "intermediate",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": ["hip flexors"],
+  "secondaryMuscles": ["lower back"],
+  "instructions": [
+    "Sit with legs extended forward.",
+    "Place one foot onto the opposite thigh.",
+    "Bring the other foot onto the opposite thigh.",
+    "Rest hands on knees with spine upright.",
+    "Maintain steady breathing."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "padmasana"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Lolasana",
+  "force": "push",
+  "level": "advanced",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["abdominals"],
+  "secondaryMuscles": ["shoulders", "triceps"],
+  "instructions": [
+    "Sit cross-legged.",
+    "Place your palms beside your hips.",
+    "Press into your hands and lift your body off the floor.",
+    "Engage your core and keep shoulders strong.",
+    "Hold briefly before lowering."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "lolasana"
+}

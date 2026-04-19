@@ -1,0 +1,19 @@
+{
+  "name": "Utthita Trikonasana",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["hamstrings"],
+  "secondaryMuscles": ["obliques", "calves"],
+  "instructions": [
+    "Stand with feet wide and arms extended sideways.",
+    "Turn front foot outward and keep back foot slightly inward.",
+    "Reach forward and lower front hand to shin or floor.",
+    "Extend top arm upward and rotate chest open.",
+    "Keep both legs straight and breathe steadily."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "utthita_trikonasana"
+}

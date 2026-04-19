@@ -1,0 +1,19 @@
+{
+  "name": "Utthita Parsvakonasana",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["quadriceps"],
+  "secondaryMuscles": ["obliques", "glutes"],
+  "instructions": [
+    "Stand with feet wide apart.",
+    "Bend front knee to 90 degrees.",
+    "Place front elbow on thigh or hand to floor.",
+    "Extend opposite arm overhead creating a straight line.",
+    "Keep chest open and breathe steadily before switching sides."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "utthita_parsvakonasana"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Matsyasana",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["chest"],
+  "secondaryMuscles": ["neck", "hip flexors"],
+  "instructions": [
+    "Lie on your back with legs extended.",
+    "Place hands under your hips.",
+    "Press elbows into the floor and lift your chest.",
+    "Gently drop the crown of your head toward the floor.",
+    "Hold while breathing deeply."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "matsyasana"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Sukhasana",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": ["hip flexors"],
+  "secondaryMuscles": ["lower back"],
+  "instructions": [
+    "Sit cross-legged on the floor.",
+    "Place hands on knees.",
+    "Lengthen your spine upright.",
+    "Relax shoulders and jaw.",
+    "Breathe slowly and evenly."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "sukhasana"
+}

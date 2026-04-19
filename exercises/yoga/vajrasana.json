@@ -1,0 +1,19 @@
+{
+  "name": "Vajrasana",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": ["quadriceps"],
+  "secondaryMuscles": ["lower back"],
+  "instructions": [
+    "Kneel on the floor with knees together.",
+    "Sit back on your heels.",
+    "Place hands on thighs with palms down.",
+    "Keep spine upright and shoulders relaxed.",
+    "Breathe slowly and evenly."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "vajrasana"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Marichyasana I",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["hamstrings"],
+  "secondaryMuscles": ["obliques", "lower back"],
+  "instructions": [
+    "Sit with one leg extended and the other bent.",
+    "Wrap your arm around the bent knee.",
+    "Clasp hands behind your back if possible.",
+    "Twist toward the bent knee.",
+    "Lengthen your spine while breathing steadily."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "marichyasana_i"
+}

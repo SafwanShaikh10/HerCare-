@@ -1,0 +1,19 @@
+{
+  "name": "Urdhva Mukha Svanasana",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["chest"],
+  "secondaryMuscles": ["triceps", "shoulders", "lower back"],
+  "instructions": [
+    "Lie face down with palms under shoulders.",
+    "Press into hands and lift chest upward.",
+    "Straighten arms and lift thighs slightly off floor.",
+    "Keep shoulders away from ears and chest open.",
+    "Gaze forward and breathe steadily."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "urdhva_mukha_svanasana"
+}

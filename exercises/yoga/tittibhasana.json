@@ -1,0 +1,19 @@
+{
+  "name": "Tittibhasana",
+  "force": "push",
+  "level": "advanced",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["shoulders"],
+  "secondaryMuscles": ["abdominals", "forearms", "adductors"],
+  "instructions": [
+    "Start in a deep squat with feet wide.",
+    "Thread your arms under your thighs as high as possible.",
+    "Place palms firmly on the floor shoulder-width apart.",
+    "Shift weight forward and straighten legs outward.",
+    "Engage core and balance steadily while breathing."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "tittibhasana"
+}

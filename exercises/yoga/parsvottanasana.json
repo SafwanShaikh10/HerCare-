@@ -1,0 +1,19 @@
+{
+  "name": "Parsvottanasana",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["hamstrings"],
+  "secondaryMuscles": ["calves", "lower back"],
+  "instructions": [
+    "Stand with one foot forward and one back.",
+    "Square your hips forward.",
+    "Inhale and lengthen your spine.",
+    "Exhale and fold over the front leg.",
+    "Hold and breathe before switching sides."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "parsvottanasana"
+}

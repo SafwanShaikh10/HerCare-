@@ -1,0 +1,19 @@
+{
+  "name": "Tolasana",
+  "force": "push",
+  "level": "advanced",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["abdominals"],
+  "secondaryMuscles": ["shoulders", "triceps"],
+  "instructions": [
+    "Sit in Lotus Pose.",
+    "Place palms firmly beside hips.",
+    "Press strongly into hands and lift entire body upward.",
+    "Keep spine upright and core tightly engaged.",
+    "Hold briefly with steady breathing before lowering."
+  ],
+  "category": "strength",
+  "images": ["", ""],
+  "id": "tolasana"
+}

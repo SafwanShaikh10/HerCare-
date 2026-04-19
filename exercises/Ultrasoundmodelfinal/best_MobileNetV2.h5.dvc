@@ -1,0 +1,5 @@
+outs:
+- md5: c1636c510eec359ba5bea3b1a45fc793
+  size: 27541136
+  hash: md5
+  path: best_MobileNetV2.h5

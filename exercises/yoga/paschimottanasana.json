@@ -1,0 +1,19 @@
+{
+  "name": "Paschimottanasana",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": ["hamstrings"],
+  "secondaryMuscles": ["lower back"],
+  "instructions": [
+    "Sit with legs extended forward.",
+    "Inhale and lengthen your spine.",
+    "Exhale and fold forward from hips.",
+    "Reach toward your feet or shins.",
+    "Relax your neck and breathe deeply."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "paschimottanasana"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Parivrtta Janu Sirsasana",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["obliques"],
+  "secondaryMuscles": ["hamstrings", "lower back"],
+  "instructions": [
+    "Sit with one leg extended and the other bent.",
+    "Reach the arm of the extended leg overhead.",
+    "Twist your torso toward the bent knee.",
+    "Lean sideways over the extended leg.",
+    "Hold and breathe before switching sides."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "parivrtta_janu_sirsasana"
+}

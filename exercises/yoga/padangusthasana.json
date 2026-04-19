@@ -1,0 +1,19 @@
+{
+  "name": "Padangusthasana",
+  "force": "pull",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": ["hamstrings"],
+  "secondaryMuscles": ["calves", "lower back"],
+  "instructions": [
+    "Stand with feet hip-width apart.",
+    "Fold forward from the hips.",
+    "Hook your big toes with your index and middle fingers.",
+    "Lengthen your spine on inhale.",
+    "Exhale and fold deeper while keeping legs straight."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "padangusthasana"
+}

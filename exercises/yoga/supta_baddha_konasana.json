@@ -1,0 +1,19 @@
+{
+  "name": "Supta Baddha Konasana",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": "isolation",
+  "equipment": "body only",
+  "primaryMuscles": ["adductors"],
+  "secondaryMuscles": ["hip flexors"],
+  "instructions": [
+    "Lie on your back.",
+    "Bring soles of feet together.",
+    "Allow knees to fall outward.",
+    "Rest arms comfortably beside you.",
+    "Relax and breathe deeply."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "supta_baddha_konasana"
+}

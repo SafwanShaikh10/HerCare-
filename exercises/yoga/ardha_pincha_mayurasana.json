@@ -1,0 +1,28 @@
+{
+  "name": "Ardha Pincha Mayurasana",
+  "force": "push",
+  "level": "advanced",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [
+    "triceps",
+    "abdominals",
+    "hamstrings"
+  ],
+  "instructions": [
+    "Start on your forearms with elbows shoulder-width apart.",
+    "Interlace your fingers or keep palms flat on the floor.",
+    "Lift your knees and straighten your legs, forming an inverted V shape.",
+    "Press firmly through your forearms while lifting your hips higher.",
+    "Hold the pose with controlled breathing before gently lowering."
+  ],
+  "category": "strength",
+  "images": [
+    "",
+    ""
+  ],
+  "id": "ardha_pincha_mayurasana"
+}

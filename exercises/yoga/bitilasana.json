@@ -1,0 +1,24 @@
+{
+  "name": "Bitilasana",
+  "force": "push",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "lower back"
+  ],
+  "secondaryMuscles": [
+    "abdominals",
+    "shoulders"
+  ],
+  "instructions": [
+    "Start on your hands and knees in tabletop position.",
+    "Align wrists under shoulders and knees under hips.",
+    "Inhale and drop your belly toward the floor.",
+    "Lift your chest and tailbone upward while keeping your neck neutral.",
+    "Exhale and transition to the opposite movement if flowing with breath."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "bitilasana"
+}

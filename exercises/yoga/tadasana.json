@@ -1,0 +1,19 @@
+{
+  "name": "Tadasana",
+  "force": "static",
+  "level": "beginner",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["quadriceps"],
+  "secondaryMuscles": ["abdominals", "calves"],
+  "instructions": [
+    "Stand with feet together or hip-width apart.",
+    "Distribute weight evenly across both feet.",
+    "Engage thighs and gently draw abdomen inward.",
+    "Lift chest, relax shoulders, and lengthen spine.",
+    "Keep chin parallel to floor and breathe steadily."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "tadasana"
+}

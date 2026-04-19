@@ -1,0 +1,19 @@
+{
+  "name": "Halasana",
+  "force": "pull",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["lower back"],
+  "secondaryMuscles": ["hamstrings", "shoulders"],
+  "instructions": [
+    "Lie on your back with arms beside you.",
+    "Lift your legs up toward the ceiling.",
+    "Slowly lower your legs behind your head.",
+    "Touch your toes to the floor if possible.",
+    "Hold steadily with controlled breathing."
+  ],
+  "category": "stretching",
+  "images": ["", ""],
+  "id": "halasana"
+}

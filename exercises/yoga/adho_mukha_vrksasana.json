@@ -1,0 +1,28 @@
+{
+  "name": "Adho Mukha Vrksasana",
+  "force": "push",
+  "level": "advanced",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": [
+    "shoulders"
+  ],
+  "secondaryMuscles": [
+    "triceps",
+    "abdominals",
+    "forearms"
+  ],
+  "instructions": [
+    "Start in Downward Facing Dog with hands shoulder-width apart.",
+    "Walk your feet closer to your hands and shift your weight into your palms.",
+    "Kick one leg upward followed by the other, stacking hips over shoulders.",
+    "Engage your core and keep your arms straight while balancing upside down.",
+    "Hold steadily with controlled breathing, then carefully lower one leg at a time."
+  ],
+  "category": "strength",
+  "images": [
+    "",
+    ""
+  ],
+  "id": "adho_mukha_vrksasana"
+}

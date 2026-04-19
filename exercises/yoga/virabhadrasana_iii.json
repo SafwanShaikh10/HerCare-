@@ -1,0 +1,19 @@
+{
+  "name": "Virabhadrasana III",
+  "force": "push",
+  "level": "intermediate",
+  "mechanic": "compound",
+  "equipment": "body only",
+  "primaryMuscles": ["glutes"],
+  "secondaryMuscles": ["hamstrings", "abdominals"],
+  "instructions": [
+    "Start in Warrior I.",
+    "Shift weight onto front leg.",
+    "Lift back leg straight behind you.",
+    "Lower torso parallel to floor.",
+    "Keep hips squared and core engaged."
+  ],
+  "category": "balance",
+  "images": ["", ""],
+  "id": "virabhadrasana_iii"
+}
