@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support Circle — SMS Alert System</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --rose-mid: #e8789e;
+      --rose-deep: #c0446e;
+      --rose-dark: #8c1f45;
+      --blush: #fdf0f4;
+      --cream: #fdfaf8;
+      --text: #2a1e24;
+      --text-muted: #7a6b72;
+      --border: rgba(192, 68, 110, 0.15);
+      --radius: 14px;
+      --radius-sm: 8px;
+      --card-shadow: 0 2px 16px rgba(140, 31, 69, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      /* Hide scrollbar for Chrome, Safari and Opera */
+      &::-webkit-scrollbar {
+        display: none;
+      }
+      /* Hide scrollbar for IE, Edge and Firefox */
+      -ms-overflow-style: none;  /* IE and Edge */
+      scrollbar-width: none;  /* Firefox */
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      min-height: 100vh;
+    }
+
+    .app-shell {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      min-height: 100vh;
+    }
+
+    /* SIDEBAR */
+    .sidebar {
+      background: #2a1e24;
+      padding: 2rem 1.25rem;
+      display: flex;
+      flex-direction: column;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 2.5rem;
+    }
+
+    .logo-icon {
+      width: 36px;
+      height: 36px;
+      background: var(--rose-mid);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+    }
+
+    .logo-text {
+      font-family: 'DM Serif Display', serif;
+      font-size: 17px;
+      color: #f7e8ed;
+    }
+
+    .nav-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      color: rgba(247, 232, 237, 0.55);
+      font-size: 14px;
+      transition: all 0.15s;
+      margin-bottom: 4px;
+      border: none;
+      background: none;
+      width: 100%;
+      text-align: left;
+    }
+
+    .nav-item:hover {
+      color: #f7e8ed;
+      background: rgba(247, 197, 213, 0.1);
+    }
+
+    .nav-item.active {
+      color: #f7e8ed;
+      background: rgba(247, 197, 213, 0.18);
+      font-weight: 500;
+    }
+
+    /* MAIN AREA */
+    .main {
+      padding: 3rem;
+      max-width: 900px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .view {
+      display: none;
+    }
+
+    .view.active {
+      display: block;
+    }
+
+    .page-header {
+      margin-bottom: 2rem;
+    }
+
+    .page-title {
+      font-family: 'DM Serif Display', serif;
+      font-size: 32px;
+      color: var(--rose-dark);
+    }
+
+    .page-subtitle {
+      font-size: 15px;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .card {
+      background: white;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      padding: 2rem;
+      box-shadow: var(--card-shadow);
+      margin-bottom: 1.5rem;
+    }
+
+    .card-title {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* FORMS */
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+
+    .form-label {
+      font-size: 14px;
+      font-weight: 500;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .form-input,
+    .form-textarea {
+      width: 100%;
+      padding: 12px 15px;
+      border: 1px solid rgba(192, 68, 110, 0.2);
+      border-radius: var(--radius-sm);
+      font-size: 15px;
+      font-family: inherit;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .form-input:focus,
+    .form-textarea:focus {
+      border-color: var(--rose-mid);
+    }
+
+    .form-textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 24px;
+      border-radius: var(--radius-sm);
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s;
+    }
+
+    .btn-primary {
+      background: var(--rose-deep);
+      color: white;
+      width: 100%;
+      justify-content: center;
+    }
+
+    .btn-primary:hover {
+      background: var(--rose-dark);
+      transform: translateY(-1px);
+    }
+
+    .btn-ghost {
+      background: var(--blush);
+      color: var(--rose-deep);
+    }
+
+    .btn-danger {
+      background: #fee2e2;
+      color: #991b1b;
+      font-size: 13px;
+      padding: 6px 12px;
+    }
+
+    /* CONTACT LIST */
+    .contact-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      margin-bottom: 10px;
+      background: #fff;
+    }
+
+    .contact-info {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .contact-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--petal);
+      color: var(--rose-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+    }
+
+    .contact-details {
+      font-size: 14px;
+    }
+
+    .contact-phone {
+      color: var(--text-muted);
+      font-size: 13px;
+      margin-top: 2px;
+    }
+
+    /* ALERT BOX */
+    .alert-box {
+      background: var(--blush);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    /* TOAST */
+    .toast {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      background: var(--text);
+      color: white;
+      padding: 12px 20px;
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      z-index: 1000;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      display: none;
+    }
+
+    /* MODAL */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5);
+      z-index: 100;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
+      background: white;
+      padding: 2rem;
+      border-radius: var(--radius);
+      width: 400px;
+    }
+
+    .notif-log {
+      margin-top: 1rem;
+      font-size: 13px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .notif-item {
+      padding: 10px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .notif-item:last-child {
+      border-bottom: none;
+    }
+
+    .notif-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #ccc;
+    }
+
+    .notif-success {
+      background: #10b981;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="logo">
+        <div class="logo-icon">🌸</div>
+        <div class="logo-text">Support Circle</div>
+      </div>
+
+      <button class="nav-item active" onclick="nav('contacts')" id="nav-contacts">
+        <span>👤</span> My Contacts
+      </button>
+      <button class="nav-item" onclick="nav('send')" id="nav-send">
+        <span>📢</span> Send SMS Alert
+      </button>
+    </aside>
+
+    <main class="main">
+      <!-- CONTACTS VIEW -->
+      <div id="view-contacts" class="view active">
+        <div class="page-header">
+          <h1 class="page-title">My Support Contacts</h1>
+          <p class="page-subtitle">Add the people who should receive your SMS alerts</p>
+        </div>
+
+        <div class="card">
+          <div class="card-title">➕ Add New Contact</div>
+          <div class="grid-layout"
+            style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1rem; margin-bottom: 1rem;">
+            <div class="form-group" style="margin-bottom:0;">
+              <label class="form-label">Full Name</label>
+              <input type="text" id="c-name" class="form-input" placeholder="e.g. Sarah">
+            </div>
+            <div class="form-group" style="margin-bottom:0;">
+              <label class="form-label">Relationship</label>
+              <select id="c-role" class="form-input">
+                <option value="Friend">Friend</option>
+                <option value="Brother">Brother</option>
+                <option value="Husband">Husband</option>
+                <option value="Partner">Partner</option>
+                <option value="Sister">Sister</option>
+                <option value="Mother">Mother</option>
+                <option value="Father">Father</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="form-group" style="margin-bottom:0;">
+              <label class="form-label">Phone Number</label>
+              <input type="text" id="c-phone" class="form-input" placeholder="+91 98765 43210">
+            </div>
+          </div>
+          <button class="btn btn-primary" onclick="addContact()">Add to Circle 🔒</button>
+        </div>
+
+        <div class="section-title"
+          style="margin-top: 2rem; font-size: 12px; text-transform: uppercase; color: var(--text-muted); font-weight: 600; letter-spacing: 0.05em; margin-bottom: 1rem;">
+          Your Circle</div>
+        <div id="contacts-list">
+          <!-- Contacts will appear here -->
+        </div>
+      </div>
+
+      <!-- SEND VIEW -->
+      <div id="view-send" class="view">
+        <div class="page-header">
+          <h1 class="page-title">Send SMS Alert</h1>
+          <p class="page-subtitle">Type a message to notify your circle via SMS</p>
+        </div>
+
+        <div class="card">
+          <div class="form-group">
+            <label class="form-label">Your Name</label>
+            <input type="text" id="sender-name" class="form-input" placeholder="e.g. Prem">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Type your message</label>
+            <textarea id="alert-message" class="form-textarea"
+              placeholder="e.g. Hey, I'm not feeling very well today. Could use some support."></textarea>
+          </div>
+
+          <div class="encrypt-badge"
+            style="background: #e8f5ef; color: #2d7a5f; padding: 12px; border-radius: 8px; font-size: 13px; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 10px;">
+            🔒 This message will be sent securely to all contacts in your circle.
+          </div>
+
+          <button class="btn btn-primary" onclick="triggerAlert()" id="btn-send">
+            Notify
+          </button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- SENDING MODAL -->
+  <div class="modal-backdrop" id="modal-sending">
+    <div class="modal">
+      <div class="modal-title">Sending Alerts</div>
+      <p class="modal-subtitle">Notifying your circle via SMS...</p>
+      <div id="sending-log" class="notif-log"></div>
+      <div style="margin-top: 1.5rem; text-align: right;">
+        <button class="btn btn-ghost" onclick="closeModal()" id="btn-done" style="display: none;">Done ✓</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script>
+    const API_BASE = 'http://localhost:3000';
+    const state = {
+      userId: 'user_123',
+      contacts: []
+    };
+
+    function nav(view) {
+      document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+      document.getElementById('view-' + view).classList.add('active');
+      document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+      document.getElementById('nav-' + view).classList.add('active');
+    }
+
+    async function init() {
+      try {
+        const res = await fetch(`${API_BASE}/support-profile/${state.userId}`);
+        const data = await res.json();
+        if (data.success) {
+          state.contacts = data.contacts;
+          renderContacts();
+        }
+      } catch (e) {
+        console.log('Starting fresh...');
+      }
+    }
+
+    function renderContacts() {
+      const list = document.getElementById('contacts-list');
+      if (state.contacts.length === 0) {
+        list.innerHTML = '<p style="text-align:center; padding: 2rem; color: var(--text-muted);">No contacts yet.</p>';
+        return;
+      }
+      list.innerHTML = state.contacts.map(c => `
+      <div class="contact-item">
+        <div class="contact-info">
+          <div class="contact-avatar">${c.name.charAt(0)}</div>
+          <div class="contact-details">
+            <div style="font-weight: 600; display: flex; align-items: center; gap: 8px;">
+              ${c.name}
+              <span style="font-size: 10px; padding: 2px 8px; border-radius: 10px; background: var(--blush); color: var(--rose-deep); font-weight: 600; border: 1px solid var(--border);">${c.role || 'Contact'}</span>
+            </div>
+            <div class="contact-phone">${c.phone}</div>
+          </div>
+        </div>
+        <button class="btn btn-danger" onclick="deleteContact('${c.id}')">Remove</button>
+      </div>
+    `).join('');
+    }
+
+    async function addContact() {
+      const name = document.getElementById('c-name').value.trim();
+      const phone = document.getElementById('c-phone').value.trim();
+      const role = document.getElementById('c-role').value;
+      if (!name || !phone) { showToast('Name and Phone are required'); return; }
+
+      const contact = { id: Date.now().toString(), name, phone, role, channels: ['sms'] };
+      state.contacts.push(contact);
+      await sync();
+      document.getElementById('c-name').value = '';
+      document.getElementById('c-phone').value = '';
+      renderContacts();
+      showToast('Contact added securely 🔒');
+    }
+
+    async function deleteContact(id) {
+      state.contacts = state.contacts.filter(c => c.id !== id);
+      await sync();
+      renderContacts();
+      showToast('Contact removed');
+    }
+
+    async function sync() {
+      await fetch(`${API_BASE}/support-profile/save`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          userId: state.userId,
+          contacts: state.contacts,
+          preferences: { foods: [], support: [], avoid: [], customMessage: '' },
+          settings: { enabled: true, autoNotify: false }
+        })
+      });
+    }
+
+    async function triggerAlert() {
+      const name = document.getElementById('sender-name').value.trim();
+      const msg = document.getElementById('alert-message').value.trim();
+      if (!name) { showToast('Please enter your name'); return; }
+      if (!msg) { showToast('Please type a message'); return; }
+      if (state.contacts.length === 0) { showToast('Add contacts first'); return; }
+
+      document.getElementById('modal-sending').classList.add('open');
+      const log = document.getElementById('sending-log');
+      log.innerHTML = '';
+      document.getElementById('btn-done').style.display = 'none';
+
+      try {
+        const res = await fetch(`${API_BASE}/period/start`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ userId: state.userId, customMessage: msg, senderName: name })
+        });
+        const data = await res.json();
+
+        data.results.forEach(r => {
+          const item = document.createElement('div');
+          item.className = 'notif-item';
+          item.innerHTML = `<div class="notif-dot ${r.status === 'success' ? 'notif-success' : ''}"></div> SMS to ${r.contact}: ${r.status}`;
+          log.appendChild(item);
+        });
+      } catch (e) {
+        log.innerHTML += '<p style="color:red; padding:10px;">Error sending SMS</p>';
+      }
+      document.getElementById('btn-done').style.display = 'inline-flex';
+    }
+
+    function closeModal() {
+      document.getElementById('modal-sending').classList.remove('open');
+    }
+
+    function showToast(m) {
+      const t = document.getElementById('toast');
+      t.textContent = m;
+      t.style.display = 'block';
+      setTimeout(() => t.style.display = 'none', 3000);
+    }
+
+    init();
+  </script>
+</body>
+
+</html>

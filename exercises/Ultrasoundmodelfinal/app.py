@@ -7,11 +7,14 @@ import mlflow
 import mlflow.keras
 
 # --- MLFLOW CONFIGURATION ---
-# Use an absolute folder path for tracking to ensure stability between processes
 import os
-tracking_path = os.path.abspath(os.path.join(os.getcwd(), "mlruns"))
-mlflow.set_tracking_uri(f"file:///{tracking_path.replace('\\', '/')}")
+# Ensure we use an absolute path for the mlruns directory relative to this file
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+tracking_path = os.path.join(BASE_DIR, "mlruns")
+formatted_path = tracking_path.replace('\\', '/')
+mlflow.set_tracking_uri(f"file:///{formatted_path}")
 mlflow.set_experiment("PCOS_Ultrasound_Diagnosis")
+print(f"[MLFLOW] Tracking initialized at: {tracking_path}")
 
 app = Flask(__name__)
 # Enable CORS so the local frontend can communicate with this API
@@ -25,6 +28,10 @@ try:
 except Exception as e:
     print(f"Error loading model from {model_path}: {e}")
     predictor = None
+
+@app.route('/health')
+def health_check():
+    return jsonify({"status": "healthy", "service": "ultrasound_api"}), 200
 
 @app.route('/predict', methods=['POST'])
 def predict():

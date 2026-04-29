@@ -40,7 +40,7 @@ class PCOSPredictor:
 
     def predict(self, img_path):
 
-        with mlflow.start_run(run_name=f"Inference_{int(time.time())}", nested=True):
+        with mlflow.start_run(run_name=f"Inference_{int(time.time())}"):
 
             mlflow.set_tag("model_type", "MobileNetV2")
             mlflow.set_tag("stage", "inference")

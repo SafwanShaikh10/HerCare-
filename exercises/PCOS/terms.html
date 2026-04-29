@@ -10,6 +10,12 @@
             margin: 0;
             padding: 0;
             box-sizing: border-box;
+            -ms-overflow-style: none; /* IE and Edge */
+            scrollbar-width: none; /* Firefox */
+        }
+
+        *::-webkit-scrollbar {
+            display: none; /* Chrome, Safari and Opera */
         }
 
         body {
@@ -62,19 +68,7 @@
             text-align: left;
         }
 
-        .terms-box::-webkit-scrollbar {
-            width: 8px;
-        }
 
-        .terms-box::-webkit-scrollbar-track {
-            background: #fce4ec;
-            border-radius: 4px;
-        }
-
-        .terms-box::-webkit-scrollbar-thumb {
-            background: #f48fb1;
-            border-radius: 4px;
-        }
 
         .terms-box p {
             margin-bottom: 10px;

@@ -1,6 +1,7 @@
 from flask import Flask, render_template, request, send_from_directory, abort
 from flask_cors import CORS
 import os
+import threading
 from exercise_finder import load_exercises, find_exercise
 
 app = Flask(__name__)
@@ -9,15 +10,28 @@ CORS(app)
 # Configuration
 EXERCISES_DIR = os.path.dirname(os.path.abspath(__file__))
 exercises = {}
+loading_complete = False
 
-# Load exercises
-try:
-    print(f"Loading exercises from {EXERCISES_DIR}")
-    exercises = load_exercises(EXERCISES_DIR)
-    print(f"Loaded {len(exercises)} exercises.")
-except Exception as e:
-    print(f"Error loading exercises: {e}")
-    exercises = {}
+def background_load():
+    global exercises, loading_complete
+    try:
+        print(f"Background loading exercises from {EXERCISES_DIR}...")
+        exercises = load_exercises(EXERCISES_DIR)
+        print(f"Loaded {len(exercises)} exercises.")
+        loading_complete = True
+    except Exception as e:
+        print(f"Error in background load: {e}")
+
+# Start background loading
+threading.Thread(target=background_load, daemon=True).start()
+
+@app.route('/health')
+def health_check():
+    return {
+        "status": "healthy" if loading_complete else "loading",
+        "service": "exercise_engine",
+        "count": len(exercises)
+    }, 200
 
 @app.route('/', methods=['GET', 'POST'])
 def index():
@@ -37,10 +51,6 @@ def index():
                     files_path = exercises[match_name]
                     with open(files_path, 'r', encoding='utf-8') as f:
                         exercise_data = json.load(f)
-                    
-                    # Add directory path to images so we can serve them
-                    # The images in JSON are relative like "3_4_Sit-Up/0.jpg"
-                    # We will serve them via a specific route
                 except Exception as e:
                     error = f"Error loading exercise data: {e}"
             else:
@@ -71,14 +81,9 @@ def api_get_exercise():
         with open(files_path, 'r', encoding='utf-8') as f:
             exercise_data = json.load(f)
         
-        # Convert relative image paths to full URLs
-        # Assuming the server is running on the current host/port
-        # We'll use request.host_url
         base_url = request.host_url
         image_urls = []
         for img_path in exercise_data.get('images', []):
-            # img_path is like "3_4_Sit-Up/0.jpg"
-            # We serve at /images/
             full_url = f"{base_url}images/{img_path}"
             image_urls.append(full_url)
             
@@ -98,7 +103,6 @@ def api_get_exercise():
 @app.route('/api/exercises/list', methods=['GET'])
 def api_list_exercises():
     try:
-        # Return sorted list of exercise names
         exercise_names = sorted(exercises.keys())
         return {"exercises": exercise_names}
     except Exception as e:

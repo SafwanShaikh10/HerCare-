@@ -1,6 +1,7 @@
 from flask import Flask, render_template, request, send_from_directory, abort
 from flask_cors import CORS
 import os
+import threading
 from exercise_finder import load_exercises, find_exercise
 
 app = Flask(__name__)
@@ -9,15 +10,28 @@ CORS(app)
 # Configuration
 EXERCISES_DIR = os.path.dirname(os.path.abspath(__file__))
 exercises = {}
+loading_complete = False
 
-# Load exercises
-try:
-    print(f"Loading exercises from {EXERCISES_DIR}")
-    exercises = load_exercises(EXERCISES_DIR)
-    print(f"Loaded {len(exercises)} exercises.")
-except Exception as e:
-    print(f"Error loading exercises: {e}")
-    exercises = {}
+def background_load():
+    global exercises, loading_complete
+    try:
+        print(f"Background loading yoga exercises from {EXERCISES_DIR}...")
+        exercises = load_exercises(EXERCISES_DIR)
+        print(f"Loaded {len(exercises)} yoga exercises.")
+        loading_complete = True
+    except Exception as e:
+        print(f"Error in yoga background load: {e}")
+
+# Start background loading
+threading.Thread(target=background_load, daemon=True).start()
+
+@app.route('/health')
+def health_check():
+    return {
+        "status": "healthy" if loading_complete else "loading",
+        "service": "yoga_ai",
+        "count": len(exercises)
+    }, 200
 
 @app.route('/', methods=['GET', 'POST'])
 def index():

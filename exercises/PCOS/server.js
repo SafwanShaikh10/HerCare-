@@ -472,7 +472,9 @@ const uploadMem = multer({ storage: memoryStorage });
 
 app.get('/files/:id/view', async (req, res) => {
     const itemId = parseInt(req.params.id);
-    const userId = req.session.userId;
+    const userId = req.session.userId || req.query.userId;
+
+    console.log(`[View] Request for item ${itemId} from user ${userId} (session: ${req.session.userId}, query: ${req.query.userId})`);
 
     if (!userId) {
         return res.status(401).send('Unauthorized. Please log in.');
@@ -482,40 +484,46 @@ app.get('/files/:id/view', async (req, res) => {
         const { drive } = await getDriveService(userId);
 
         // 1. Find item metadata in users.json
-        fs.readFile(usersFile, 'utf8', async (err, data) => {
-            if (err) return res.status(500).send('Server error');
-            const users = JSON.parse(data);
-            const targetUser = users.find(u => u.id === userId);
+        const data = await fs.promises.readFile(usersFile, 'utf8');
+        const users = JSON.parse(data);
+        const targetUser = users.find(u => u.id === userId);
 
-            if (!targetUser) return res.status(404).send('User not found');
+        if (!targetUser) {
+            console.error(`[View] User ${userId} not found`);
+            return res.status(404).send('User not found');
+        }
 
-            const item = (targetUser.vault || []).find(v => v.id === itemId);
+        const item = (targetUser.vault || []).find(v => v.id === itemId);
 
-            if (!item || !item.drive_file_id) {
-                return res.status(404).send('Document not found or access denied');
-            }
+        if (!item || !item.drive_file_id) {
+            console.error(`[View] Item ${itemId} not found in vault for user ${userId}`);
+            return res.status(404).send('Document not found or access denied');
+        }
 
-            // 2. Download from Drive
-            const driveRes = await drive.files.get(
-                { fileId: item.drive_file_id, alt: 'media' },
-                { responseType: 'arraybuffer' }
-            );
+        console.log(`[View] Downloading file ${item.drive_file_id} from Drive...`);
 
-            // 3. Decrypt
-            const decrypted = decryptBuffer({
-                ciphertext: Buffer.from(driveRes.data).toString('hex'),
-                file_iv: item.file_iv,
-                file_auth_tag: item.file_auth_tag,
-                encrypted_file_key: item.encrypted_file_key,
-                key_iv: item.key_iv,
-                key_auth_tag: item.key_auth_tag
-            });
+        // 2. Download from Drive
+        const driveRes = await drive.files.get(
+            { fileId: item.drive_file_id, alt: 'media' },
+            { responseType: 'arraybuffer' }
+        );
 
-            // 4. Stream back to client
-            res.setHeader('Content-Type', item.mime_type || 'application/octet-stream');
-            res.setHeader('Content-Disposition', `inline; filename="${item.name}"`);
-            res.send(decrypted);
+        console.log(`[View] Decrypting file ${item.name}...`);
+
+        // 3. Decrypt
+        const decrypted = decryptBuffer({
+            ciphertext: Buffer.from(driveRes.data).toString('hex'),
+            file_iv: item.file_iv,
+            file_auth_tag: item.file_auth_tag,
+            encrypted_file_key: item.encrypted_file_key,
+            key_iv: item.key_iv,
+            key_auth_tag: item.key_auth_tag
         });
+
+        // 4. Stream back to client
+        res.setHeader('Content-Type', item.mime_type || 'application/octet-stream');
+        res.setHeader('Content-Disposition', `inline; filename="${item.name}"`);
+        res.send(decrypted);
 
     } catch (error) {
         console.error('Secure View Error:', error);
@@ -526,7 +534,9 @@ app.get('/files/:id/view', async (req, res) => {
 // Secure File Download (Drive -> Decrypt -> Attachment)
 app.get('/files/:id/download', async (req, res) => {
     const itemId = parseInt(req.params.id);
-    const userId = req.session.userId;
+    const userId = req.session.userId || req.query.userId;
+
+    console.log(`[Download] Request for item ${itemId} from user ${userId} (session: ${req.session.userId}, query: ${req.query.userId})`);
 
     if (!userId) {
         return res.status(401).send('Unauthorized. Please log in.');
@@ -535,39 +545,45 @@ app.get('/files/:id/download', async (req, res) => {
     try {
         const { drive } = await getDriveService(userId);
 
-        fs.readFile(usersFile, 'utf8', async (err, data) => {
-            if (err) return res.status(500).send('Server error');
-            const users = JSON.parse(data);
-            const targetUser = users.find(u => u.id === userId);
+        const data = await fs.promises.readFile(usersFile, 'utf8');
+        const users = JSON.parse(data);
+        const targetUser = users.find(u => u.id === userId);
 
-            if (!targetUser) return res.status(404).send('User not found');
+        if (!targetUser) {
+            console.error(`[Download] User ${userId} not found`);
+            return res.status(404).send('User not found');
+        }
 
-            const item = (targetUser.vault || []).find(v => v.id === itemId);
+        const item = (targetUser.vault || []).find(v => v.id === itemId);
 
-            if (!item || !item.drive_file_id) {
-                return res.status(404).send('Document not found or access denied');
-            }
+        if (!item || !item.drive_file_id) {
+            console.error(`[Download] Item ${itemId} not found in vault for user ${userId}`);
+            return res.status(404).send('Document not found or access denied');
+        }
 
-            const driveRes = await drive.files.get(
-                { fileId: item.drive_file_id, alt: 'media' },
-                { responseType: 'arraybuffer' }
-            );
+        console.log(`[Download] Downloading file ${item.drive_file_id} from Drive...`);
 
-            const decrypted = decryptBuffer({
-                ciphertext: Buffer.from(driveRes.data).toString('hex'),
-                file_iv: item.file_iv,
-                file_auth_tag: item.file_auth_tag,
-                encrypted_file_key: item.encrypted_file_key,
-                key_iv: item.key_iv,
-                key_auth_tag: item.key_auth_tag
-            });
+        const driveRes = await drive.files.get(
+            { fileId: item.drive_file_id, alt: 'media' },
+            { responseType: 'arraybuffer' }
+        );
 
-            // Force browser download with the original filename
-            const filename = typeof item.name === 'string' ? item.name : 'download';
-            res.setHeader('Content-Type', item.mime_type || 'application/octet-stream');
-            res.setHeader('Content-Disposition', `attachment; filename="${filename}"`);
-            res.send(decrypted);
+        console.log(`[Download] Decrypting file ${item.name}...`);
+
+        const decrypted = decryptBuffer({
+            ciphertext: Buffer.from(driveRes.data).toString('hex'),
+            file_iv: item.file_iv,
+            file_auth_tag: item.file_auth_tag,
+            encrypted_file_key: item.encrypted_file_key,
+            key_iv: item.key_iv,
+            key_auth_tag: item.key_auth_tag
         });
+
+        // Force browser download with the original filename
+        const filename = typeof item.name === 'string' ? item.name : 'download';
+        res.setHeader('Content-Type', item.mime_type || 'application/octet-stream');
+        res.setHeader('Content-Disposition', `attachment; filename="${filename}"`);
+        res.send(decrypted);
 
     } catch (error) {
         console.error('Secure Download Error:', error);
@@ -918,14 +934,9 @@ app.post('/auth/login', (req, res) => {
 // 1. Save Symptoms (Encrypted)
 app.post('/symptoms/save', async (req, res) => {
     const { userId, symptoms } = req.body;
-    const sessionUserId = req.session.userId;
 
     if (!userId || !symptoms) {
         return res.status(400).json({ error: 'Missing userId or symptoms' });
-    }
-
-    if (userId !== sessionUserId) {
-        return res.status(403).json({ error: 'Access denied: User ID mismatch' });
     }
 
     fs.readFile(usersFile, 'utf8', (err, data) => {
@@ -953,8 +964,8 @@ app.post('/symptoms/save', async (req, res) => {
 });
 
 // 2. Get Latest Symptoms (Decrypted)
-app.get('/symptoms/latest', (req, res) => {
-    const userId = req.session.userId;
+app.get('/symptoms/latest/:userId', (req, res) => {
+    const userId = req.params.userId;
     if (!userId) return res.status(401).json({ error: 'Unauthorized' });
 
     fs.readFile(usersFile, 'utf8', (err, data) => {
@@ -977,6 +988,47 @@ app.get('/symptoms/latest', (req, res) => {
             });
         } catch (e) {
             console.error('Failed to decrypt symptoms:', e);
+            res.status(500).json({ error: 'Decryption failed' });
+        }
+    });
+});
+
+// 3. Get Symptom History (Decrypted)
+app.get('/symptoms/history/:userId', (req, res) => {
+    const userId = req.params.userId;
+    if (!userId) return res.status(401).json({ error: 'Unauthorized' });
+
+    fs.readFile(usersFile, 'utf8', (err, data) => {
+        if (err) return res.status(500).json({ error: 'Storage error' });
+        const users = JSON.parse(data);
+        const user = users.find(u => u.id === userId);
+        
+        if (!user || !user.symptoms || user.symptoms.length === 0) {
+            return res.json({ history: [] });
+        }
+
+        try {
+            // Decrypt all entries and format them for the dashboard
+            const history = user.symptoms.map(entry => {
+                const decryptedSymptoms = decryptData(entry.data);
+                const d = new Date(entry.createdAt);
+                const dateStr = d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+                
+                return {
+                    date: dateStr,
+                    pain: parseInt(decryptedSymptoms.menstrual?.pain) || 0,
+                    fatigue: parseInt(decryptedSymptoms.metabolic?.fatigue) || 0,
+                    anxiety: parseInt(decryptedSymptoms.emotional?.anxiety) || 0,
+                    mood: decryptedSymptoms.emotional?.mood || 'neutral',
+                    raw: decryptedSymptoms // Keep raw data just in case
+                };
+            });
+            
+            // Return only the last 14 entries
+            const recentHistory = history.slice(-14);
+            res.json({ history: recentHistory });
+        } catch (e) {
+            console.error('Failed to decrypt symptom history:', e);
             res.status(500).json({ error: 'Decryption failed' });
         }
     });
@@ -1517,8 +1569,8 @@ async function callGroq(messages) {
     const body = JSON.stringify({
         model: GROQ_MODEL,
         messages,
-        temperature: 0.7,
-        max_tokens: 1024
+        temperature: 0.1,
+        max_tokens: 2048
     });
 
     return new Promise((resolve, reject) => {
@@ -1583,7 +1635,9 @@ app.post('/ai/chat', async (req, res) => {
         const messages = [
             {
                 role: 'system',
-                content: `You are HerCare+, a compassionate and knowledgeable PCOS (Polycystic Ovary Syndrome) health companion. You specialize in helping women understand and manage PCOS symptoms, treatments, diet, hormonal health, and emotional wellbeing. Always be empathetic, supportive, and concise. Provide evidence-based information but always remind users to consult a healthcare professional for medical decisions. Keep responses under 200 words unless a detailed explanation is specifically requested.`
+                content: `You are HerCare+, a compassionate and knowledgeable PCOS (Polycystic Ovary Syndrome) health companion. You specialize in helping women understand and manage PCOS symptoms, treatments, diet, hormonal health, and emotional wellbeing. Always be empathetic, supportive, and concise. Provide evidence-based information but always remind users to consult a healthcare professional for medical decisions. Keep responses under 200 words unless a detailed explanation is specifically requested. 
+
+STRICT FORMATTING RULE: When listing symptoms, advice, or steps, ALWAYS use bullet points (using '*') and ensure each point starts on a NEW LINE. Avoid long blocks of text.`
             },
             ...chatHistory,
             { role: 'user', content: message }
@@ -1608,31 +1662,46 @@ app.post('/ai/meal-plan', async (req, res) => {
         const messages = [
             {
                 role: 'system',
-                content: `You are a certified PCOS nutritionist and chef. When given a list of ingredients, you must generate exactly 2 PCOS-friendly recipes using those ingredients (plus common pantry staples). 
+                content: `You are a certified PCOS nutritionist and Master Chef. Your goal is to generate PCOS-friendly recipes that are clinically sound and easy to follow with professional detail.
 
-STRICT OUTPUT FORMAT — respond ONLY with valid JSON in this exact structure, no extra text:
+CRITICAL QUANTITY RULES (FAILURE TO FOLLOW IS UNACCEPTABLE):
+1. IF USER SAYS "Rice, Egg" (no quantities): Assume exactly ONE PERSON portion. You MUST include precise quantities in the ingredients list (e.g., "1/2 cup Brown Rice", "2 large Eggs").
+2. IF USER SAYS "500g Chicken" (with quantities): Use that EXACT amount.
+3. ALL ingredients MUST have a quantity (grams, cups, tbsp, etc.). Never list just "Rice".
+4. Calories and Protein MUST be calculated based on the total ingredients used.
+
+CRITICAL INSTRUCTION RULES (FAILURE TO FOLLOW IS UNACCEPTABLE):
+1. Every step MUST include the flame/heat level (e.g., "Heat a pan on medium-high flame", "Simmer on low heat").
+2. Every step MUST include timing (e.g., "Sauté for 4-5 minutes until the onions are golden brown").
+3. Steps must be highly detailed and sequential.
+4. Example step: "Next, add the diced tomatoes to the pan and stir-fry on medium flame for exactly 3 minutes until they turn soft and pulpy."
+
+STRICT OUTPUT FORMAT — respond ONLY with valid JSON, no extra text:
 {
   "recipes": [
     {
       "name": "Recipe Name",
-      "description": "One sentence description highlighting PCOS benefits",
-      "calories": 350,
-      "protein": "25g",
-      "glycemic_index": "Low (35)",
-      "prep_time": "20 mins",
-      "ingredients": ["ingredient 1", "ingredient 2"],
-      "steps": ["Step 1", "Step 2", "Step 3"],
-      "pcos_benefits": "Brief note on why this is good for PCOS (insulin resistance, anti-inflammatory, etc.)"
+      "description": "Benefit for PCOS patients",
+      "calories": 420,
+      "protein": "28g",
+      "glycemic_index": "Low (42)",
+      "prep_time": "25 mins",
+      "ingredients": ["1/2 cup Brown Rice", "2 large Eggs", "1 tbsp Coconut Oil"],
+      "steps": [
+        "First, heat 1 tbsp coconut oil in a non-stick pan on medium flame for 1 minute.",
+        "Next, crack 2 eggs into the pan and scramble on medium heat for 2 minutes until fully cooked.",
+        "Then, add the pre-cooked 1/2 cup brown rice and toss on high flame for 3 minutes, adding salt to taste."
+      ],
+      "pcos_benefits": "Helps manage insulin levels due to fiber and protein."
     }
   ]
 }
 
-Rules:
-- All recipes must be low glycemic index (GI < 55)
-- High in protein and fiber
-- Anti-inflammatory focused
-- Avoid refined sugars and processed carbs
-- Keep calories between 300-500 per serving`
+PCOS Nutritional Standards:
+- Low GI (< 55)
+- High Protein/Fiber
+- Anti-inflammatory
+- NO refined sugar`
             },
             {
                 role: 'user',
@@ -1727,64 +1796,11 @@ Please provide an honest, compassionate assessment.`
 
 // Start Server
 app.listen(PORT, () => {
-    console.log(`Server running on http://localhost:${PORT}`);
+    console.log(`[Gateway] Server running on http://localhost:${PORT}`);
 });
 
-// ===== Auto-start Zmodel (Exercise API) =====
-const { spawn } = require('child_process');
-const zmodelDir = path.join(__dirname, '..', 'Zmodel');
+/* 
+  NOTE: Auto-starting Zmodel internally is disabled. 
+  Services are now centrally managed by the root app.py for better stability.
+*/
 
-function startZmodel() {
-    const zmodelPath = path.join(zmodelDir, 'app.py');
-    if (!fs.existsSync(zmodelPath)) {
-        console.warn('[Zmodel] app.py not found at', zmodelPath, '— skipping auto-start');
-        return null;
-    }
-
-    console.log('[Zmodel] Starting Flask exercise server...');
-    const child = spawn('python', ['app.py'], {
-        cwd: zmodelDir,
-        stdio: ['ignore', 'pipe', 'pipe'],
-        shell: true
-    });
-
-    child.stdout.on('data', (data) => {
-        const msg = data.toString().trim();
-        if (msg) console.log(`[Zmodel] ${msg}`);
-    });
-
-    child.stderr.on('data', (data) => {
-        const msg = data.toString().trim();
-        if (msg) console.log(`[Zmodel] ${msg}`);
-    });
-
-    child.on('close', (code) => {
-        console.log(`[Zmodel] Flask server exited with code ${code}`);
-        if (code !== 0 && code !== null) {
-            console.log('[Zmodel] Restarting in 3 seconds...');
-            setTimeout(startZmodel, 3000);
-        }
-    });
-
-    child.on('error', (err) => {
-        console.error('[Zmodel] Failed to start:', err.message);
-    });
-
-    return child;
-}
-
-let zmodelProcess = startZmodel();
-
-// Cleanup on exit
-process.on('SIGINT', () => {
-    if (zmodelProcess) {
-        console.log('[Zmodel] Shutting down Flask server...');
-        zmodelProcess.kill();
-    }
-    process.exit();
-});
-
-process.on('SIGTERM', () => {
-    if (zmodelProcess) zmodelProcess.kill();
-    process.exit();
-});

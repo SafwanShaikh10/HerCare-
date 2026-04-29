@@ -9,6 +9,10 @@ CORS(app)
 app.config['UPLOAD_FOLDER'] = 'uploads'
 os.makedirs(app.config['UPLOAD_FOLDER'], exist_ok=True)
 
+@app.route('/health')
+def health_check():
+    return jsonify({"status": "healthy", "service": "lab_scanner"}), 200
+
 @app.route('/')
 def index():
     return render_template('index.html')
